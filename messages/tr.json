@@ -1,0 +1,23 @@
+{
+  "common": {
+    "welcome": "Hoş geldiniz",
+    "loading": "Yükleniyor...",
+    "login": "Giriş yap",
+    "register": "Kayıt ol",
+    "logout": "Çıkış",
+    "vacancies": "İş ilanları",
+    "candidates": "Adaylar",
+    "profile": "Profil",
+    "myVacancies": "İlanlarım",
+    "postJob": "İlan Ver",
+    "applications": "Başvurular",
+    "languageSelector": "Dil seçin",
+    "toggleTheme": "Temayı değiştir",
+    "errorGeneric": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "pageOf": "Sayfa {page} / {totalPages}"
+  }
+}

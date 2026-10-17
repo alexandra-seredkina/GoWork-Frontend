@@ -1,0 +1,23 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "vacancies": "Vacancies",
+    "candidates": "Candidates",
+    "profile": "Profile",
+    "myVacancies": "My Vacancies",
+    "postJob": "Post Job",
+    "applications": "Applications",
+    "languageSelector": "Select language",
+    "toggleTheme": "Toggle theme",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {totalPages}"
+  }
+}

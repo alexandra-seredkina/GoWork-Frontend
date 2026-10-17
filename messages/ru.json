@@ -1,0 +1,23 @@
+{
+  "common": {
+    "welcome": "Добро пожаловать",
+    "loading": "Загрузка...",
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти",
+    "vacancies": "Вакансии",
+    "candidates": "Кандидаты",
+    "profile": "Профиль",
+    "myVacancies": "Мои вакансии",
+    "postJob": "Создать вакансию",
+    "applications": "Отклики",
+    "languageSelector": "Выбрать язык",
+    "toggleTheme": "Переключить тему",
+    "errorGeneric": "Что-то пошло не так. Попробуйте снова.",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "previous": "Назад",
+    "next": "Вперёд",
+    "pageOf": "Страница {page} из {totalPages}"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "common": {
+    "welcome": "Ласкаво просимо",
+    "loading": "Завантаження...",
+    "login": "Увійти",
+    "register": "Реєстрація",
+    "logout": "Вихід",
+    "vacancies": "Вакансії",
+    "candidates": "Кандидати",
+    "profile": "Профіль",
+    "myVacancies": "Мої вакансії",
+    "postJob": "Створити вакансію",
+    "applications": "Відгуки",
+    "languageSelector": "Вибрати мову",
+    "toggleTheme": "Змінити тему",
+    "errorGeneric": "Щось пішло не так. Спробуйте ще раз.",
+    "cancel": "Скасувати",
+    "confirm": "Підтвердити",
+    "previous": "Назад",
+    "next": "Далі",
+    "pageOf": "Сторінка {page} з {totalPages}"
+  }
+}

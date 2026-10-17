@@ -1,0 +1,23 @@
+{
+  "common": {
+    "welcome": "Xoş gəlmisiniz",
+    "loading": "Yüklənir...",
+    "login": "Daxil ol",
+    "register": "Qeydiyyat",
+    "logout": "Çıxış",
+    "vacancies": "Vakansiyalar",
+    "candidates": "Namizədlər",
+    "profile": "Profil",
+    "myVacancies": "Vakansiyalarım",
+    "postJob": "Vakansiya yarat",
+    "applications": "Müraciətlər",
+    "languageSelector": "Dil seçin",
+    "toggleTheme": "Mövzunu dəyiş",
+    "errorGeneric": "Xəta baş verdi. Zəhmət olmasa yenidən cəhd edin.",
+    "cancel": "Ləğv et",
+    "confirm": "Təsdiq et",
+    "previous": "Əvvəlki",
+    "next": "Növbəti",
+    "pageOf": "Səhifə {page} / {totalPages}"
+  }
+}
