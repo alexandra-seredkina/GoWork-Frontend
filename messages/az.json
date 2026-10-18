@@ -19,5 +19,204 @@
     "previous": "Əvvəlki",
     "next": "Növbəti",
     "pageOf": "Səhifə {page} / {totalPages}"
+  },
+  "landing": {
+    "hero": {
+      "title": "Arzuladığınız işi və ya mükəmməl namizədi tapın",
+      "subtitle": "Gürcüstan və region üçün çoxdilli iş bazarı",
+      "ctaBusiness": "İşəgötürənlər üçün",
+      "ctaCandidate": "İş axtaranlar üçün"
+    },
+    "forBusiness": {
+      "title": "Biznes üçün",
+      "subtitle": "Ən yaxşı mütəxəssisləri tez və səmərəli şəkildə tapın",
+      "feature1": {
+        "title": "Geniş əhatə",
+        "description": "Müxtəlif ölkələrdən və mədəniyyətlərdən minlərlə namizədə çıxış"
+      },
+      "feature2": {
+        "title": "Ağıllı axtarış",
+        "description": "Bacarıqlar və təcrübəyə görə AI ilə dəstəklənən namizəd uyğunlaşdırması"
+      },
+      "feature3": {
+        "title": "Asan idarəetmə",
+        "description": "İş elanları yerləşdirmək və müraciətləri görmək üçün rahat panel"
+      },
+      "feature4": {
+        "title": "Çoxdilli",
+        "description": "Namizədlərlə öz dillərində ünsiyyət"
+      }
+    },
+    "forCandidates": {
+      "title": "İş axtaranlar üçün",
+      "subtitle": "Sizə uyğun iş tapın",
+      "feature1": {
+        "title": "Minlərlə vakansiya",
+        "description": "Təsdiq edilmiş işəgötürənlərdən aktual təkliflər"
+      },
+      "feature2": {
+        "title": "Fərdiləşdirmə",
+        "description": "Profilinizə əsasən iş təklifləri"
+      },
+      "feature3": {
+        "title": "Sadəlik",
+        "description": "Dəqiqələr ərzində profil yaradın və təkliflər almağa başlayın"
+      },
+      "feature4": {
+        "title": "Çoxdilli",
+        "description": "İnterfeys və vakansiyalar 7 dildə"
+      }
+    },
+    "features": {
+      "title": "Niyə GoWork seçməli",
+      "feature1": {
+        "title": "Sürətli axtarış",
+        "description": "Dəqiqələr ərzində iş və ya namizəd tapın"
+      },
+      "feature2": {
+        "title": "Təhlükəsizlik",
+        "description": "Təsdiq edilmiş işəgötürənlər və şəxsi məlumatların qorunması"
+      },
+      "feature3": {
+        "title": "Dəstək",
+        "description": "İş axtarışı və ya işə qəbul prosesinin bütün mərhələlərində kömək"
+      }
+    },
+    "cta": {
+      "title": "Başlamağa hazırsınız?",
+      "subtitle": "Artıq iş və ya işçi tapmış minlərlə istifadəçiyə qoşulun",
+      "button": "İndi başla"
+    },
+    "statistics": {
+      "title": "GoWork rəqəmlərlə",
+      "subtitle": "İnsanların iş tapmasına və şirkətlərin istedad tapmasına kömək edirik",
+      "stat1": "Aktiv istifadəçilər",
+      "stat2": "Vakansiyalar",
+      "stat3": "Şirkətlər",
+      "stat4": "Dillər"
+    },
+    "testimonials": {
+      "title": "İstifadəçilərimiz nə deyir",
+      "subtitle": "Artıq iş və ya işçi tapmışlardan real rəylər",
+      "testimonial1": {
+        "name": "Mariya Petrova",
+        "role": "UX Dizayner",
+        "text": "Bir həftə ərzində arzuladığım işi tapdım! Platform çox rahatdır, xüsusən çoxdilli interfeys. Hamıya tövsiyə edirəm!"
+      },
+      "testimonial2": {
+        "name": "Dmitri İvanov",
+        "role": "HR Meneceri",
+        "text": "İstedad tapmaq üçün əla xidmət. AI uyğunlaşdırması həqiqətən işləyir - 3 gündə mükəmməl namizədi tapdıq."
+      },
+      "testimonial3": {
+        "name": "Anna Smirnova",
+        "role": "Frontend Developer",
+        "text": "Gürcüstana köçdüm və GoWork sayəsində tez iş tapdım. Bir neçə dildə dəstək həqiqətən həyat qurtarıcıdır!"
+      }
+    },
+    "faq": {
+      "title": "Tez-tez verilən suallar",
+      "subtitle": "GoWork haqqında bilməli olduğunuz hər şey",
+      "q1": {
+        "question": "Platformdan istifadənin dəyəri nə qədərdir?",
+        "answer": "İş axtaranlar üçün əsas istifadə pulsuzdur. İşəgötürənlər üçün şirkətin ehtiyaclarından asılı olaraq müxtəlif qiymət planları mövcuddur."
+      },
+      "q2": {
+        "question": "Platform hansı dillərdə mövcuddur?",
+        "answer": "GoWork 6 dili dəstəkləyir: İngilis, Rus, Azərbaycan, Ukrayna, Ərəb və Türk."
+      },
+      "q3": {
+        "question": "AI namizəd uyğunlaşdırması necə işləyir?",
+        "answer": "Sistemimiz ən uyğun namizədləri tapmaq üçün bacarıqları, iş təcrübəsini və iş tələblərini təhlil edir. Bu vaxt qazanır və işə qəbul keyfiyyətini artırır."
+      },
+      "q4": {
+        "question": "Şəxsi məlumatlarım təhlükəsizdirmi?",
+        "answer": "Bəli, məlumat təhlükəsizliyinə ciddi şəkildə önəm veririk. Bütün şəxsi məlumatlar qorunur və beynəlxalq məlumat qorunması standartlarına uyğun olaraq işlənir."
+      },
+      "q5": {
+        "question": "Platformu mobil cihazda istifadə edə bilərəmmi?",
+        "answer": "Bəli, veb saytımız mobil cihazlar üçün tam optimallaşdırılıb. Gələcəkdə iOS və Android üçün mobil tətbiqlər buraxmağı planlaşdırırıq."
+      }
+    }
+  },
+  "terms": {
+    "title": "İstifadə Qaydaları və Məxfilik Siyasəti",
+    "section1": {
+      "title": "1. Ümumi Müddəalar",
+      "content": "Bu İstifadə Qaydaları və Məxfilik Siyasəti (bundan sonra - \"Qaydalar\") GoWork (bundan sonra - \"Xidmət\", \"biz\") və platforma istifadəçiləri (bundan sonra - \"İstifadəçi\", \"siz\") arasındakı münasibətləri tənzimləyir. Xidmətimizdən istifadə etməklə, siz bu Qaydalarla razılaşırsınız."
+    },
+    "section2": {
+      "title": "2. Şəxsi Məlumatların Toplanması və İşlənməsi",
+      "content": "Biz aşağıdakı şəxsi məlumatları toplayırıq və işləyirik:",
+      "item1": "Əlaqə məlumatları: email, telefon",
+      "item2": "Peşəkar məlumatlar: tərcümeyi-hal, iş təcrübəsi, bacarıqlar, təhsil",
+      "item3": "Autentifikasiya məlumatları: parol (şifrələnmiş formada)",
+      "item4": "Texniki məlumatlar: IP ünvanı, brauzer növü, cihaz məlumatları",
+      "item5": "İstifadə məlumatları: axtarış tarixçəsi, vakansiyalara müraciətlər, platforma ilə qarşılıqlı əlaqə"
+    },
+    "section3": {
+      "title": "3. Məlumatların İşlənməsinin Məqsədləri",
+      "content": "Şəxsi məlumatlar aşağıdakı məqsədlər üçün işlənir: platforma xidmətlərinin təmin edilməsi, vakansiyaların və namizədlərin uyğunlaşdırılması, işəgötürənlər və iş axtaranlar arasında əlaqə, xidmət keyfiyyətinin yaxşılaşdırılması, platformanın təhlükəsizliyinin təmin edilməsi, qanuni öhdəliklərin yerinə yetirilməsi."
+    },
+    "section4": {
+      "title": "4. İşlənmənin Hüquqi Əsasları",
+      "content": "Şəxsi məlumatların işlənməsi aşağıdakı əsaslarla həyata keçirilir: istifadəçinin razılığı, müqavilənin yerinə yetirilməsi zərurəti, qanuni öhdəliklərin yerinə yetirilməsi, xidmətin qanuni maraqları."
+    },
+    "section5": {
+      "title": "5. Məlumatların Üçüncü Tərəflərə Ötürülməsi",
+      "content": "Biz şəxsi məlumatları üçüncü tərəflərə ötürmürük, istisna olmaqla: xidmətlərin təmin edilməsi üçün zəruri olduqda (məsələn, vakansiyaya müraciət edərkən işəgötürənlərə), qanunun tələbi ilə, sizin açıq razılığınızla."
+    },
+    "section6": {
+      "title": "6. Məlumatların Saxlanması",
+      "content": "Şəxsi məlumatlar istifadəçi hesabının fəaliyyət müddəti ərzində və qanuni öhdəlikləri yerinə yetirmək üçün lazım olan müddət ərzində saxlanılır. Hesab silindikdən sonra məlumatlar 30 gün ərzində silinir, qanunla saxlamalı olduğumuz məlumatlar istisna olmaqla."
+    },
+    "section7": {
+      "title": "7. İstifadəçinin Hüquqları",
+      "content": "Sizin hüququnuz var: şəxsi məlumatlarınız haqqında məlumat almaq, səhv məlumatların düzəldilməsini tələb etmək, məlumatların silinməsini tələb etmək, məlumatların işlənməsinə etiraz etmək, məlumatların işlənməsinə razılığı geri götürmək, məlumatlarınızın surətini strukturlaşdırılmış formatda almaq."
+    },
+    "section8": {
+      "title": "8. Məlumatların Təhlükəsizliyi",
+      "content": "Biz şəxsi məlumatları icazəsiz girişdən, dəyişiklikdən, açıqlamadan və ya məhv edilməsindən qorumaq üçün texniki və təşkilati tədbirlər tətbiq edirik. Parollar şifrələnmiş formada saxlanılır. Təhlükəsiz əlaqə (HTTPS) istifadə olunur."
+    },
+    "section9": {
+      "title": "9. Xidmətin İstifadəsi",
+      "content": "İstifadəçi öhdəsinə götürür: etibarlı məlumat təqdim etmək, xidməti qanunsuz məqsədlər üçün istifadə etməmək, yalan və ya yanıldıcı məlumat yayımlamamaq, digər istifadəçilərin hüquqlarına hörmət etmək, məşğulluq və şəxsi məlumatların mühafizəsi qanunvericiliyinə riayət etmək."
+    },
+    "section10": {
+      "title": "10. Əlaqə",
+      "content": "Şəxsi məlumatların işlənməsi və xidmətin istifadəsi ilə bağlı suallar üçün platformada geri əlaqə forması vasitəsilə və ya əlaqələrdə göstərilən email ünvanı ilə bizimlə əlaqə saxlaya bilərsiniz."
+    },
+    "section11": {
+      "title": "11. Məsuliyyətin Məhdudlaşdırılması",
+      "content": "Xidmət \"olduğu kimi\" heç bir zəmanət olmadan, açıq və ya zımni şəkildə təqdim olunur. Biz məsuliyyət daşımırıq: istifadəçilər tərəfindən yerləşdirilən məlumatların dəqiqliyi, tamlığı və ya aktual olması; xidmətin istifadəsindən və ya istifadə oluna bilməməsindən yaranan hər hansı zərər, birbaşa və ya dolayı; işəgötürənlər və namizədlər daxil olmaqla üçüncü tərəflərin hərəkətləri; platformada yerləşdirilən məlumatlara əsasən qəbul edilən qərarlar. Xidmətin maksimum məsuliyyəti istifadəçinin son 12 ay ərzində platformadan istifadə üçün ödədiyi məbləğlə və ya 100 ABŞ dolları ilə məhdudlaşdırılır, hansı ki azdırsa."
+    },
+    "section12": {
+      "title": "12. Zəmanətlərin İnkarı",
+      "content": "Biz zəmanət vermirik: xidmətin fasiləsiz işləməsi; səhvlərin və ya nasazlıqların olmaması; xidmətin istifadəçinin konkret tələblərinə uyğunluğu; platforma vasitəsilə iş tapma və ya işə götürmə uğuru; istifadəçilər tərəfindən yerləşdirilən məlumatların dəqiqliyi. İstifadəçi xidmətdən öz riski ilə istifadə edir."
+    },
+    "section13": {
+      "title": "13. İstifadəçi Məzmunu",
+      "content": "Biz istifadəçilər tərəfindən yerləşdirilən məzmundan, o cümlədən tərcümeyi-hal, iş təsvirləri, fotoşəkillər və digər məlumatlardan məsuliyyət daşımırıq. İstifadəçilər yerləşdirilən məzmun üçün tam məsuliyyət daşıyır və onu nəşr etmək üçün bütün lazımi hüquqlara malik olduqlarını zəmanət verirlər. Bu Şərtləri və ya qanunvericiliyi pozan hər hansı məzmunu əvvəlcədən xəbərdarlıq etmədən silmək hüququnu qoruyuruq."
+    },
+    "section14": {
+      "title": "14. Şərtlərin Dəyişdirilməsi",
+      "content": "Biz bu Şərtləri istənilən vaxt əvvəlcədən xəbərdarlıq etmədən dəyişdirmək, əlavə etmək və ya dayandırmaq hüququnu qoruyuruq. Dəyişikliklər platformada yayımlandığı andan qüvvəyə minir. Dəyişikliklərdən sonra xidmətdən istifadəyə davam etmək yeni şərtlərlə razılaşdığınızı bildirir. Dəyişikliklərlə razılaşmırsınızsa, xidmətdən istifadəni dayandırmalı və hesabınızı silməlisiniz."
+    },
+    "section15": {
+      "title": "15. Girişin Dayandırılması",
+      "content": "Biz istənilən vaxt, öz münasibətimizlə və izah etmədən istifadəçinin xidmətə girişini dayandırmaq və ya kəsilmək, hesabı və bütün əlaqəli məzmunu silmək hüququnu qoruyuruq, əgər istifadəçi bu Şərtləri, qanunvericiliyi pozursa və ya digər istifadəçilərin hüquqlarını və ya platformanın təhlükəsizliyini qorumaq üçün zəruridirsə."
+    },
+    "section16": {
+      "title": "16. Arbitraj və Tətbiq Olunan Hüquq",
+      "content": "Bu Şərtlərdən yaranan və ya xidmətin istifadəsi ilə əlaqəli hər hansı mübahisə şirkətin qeydiyyat yurisdiksiyasında qüvvədə olan arbitraj qaydalarına uyğun olaraq məcburi arbitraj yolu ilə həll edilməlidir. İstifadəçi məhkəmə iclası hüququndan imtina edir və fərdi arbitraja razılaşır. Bu Şərtlərə şirkətin qeydiyyat yurisdiksiyasının qanunvericiliyi tətbiq olunur. Hər hansı iddia iddianın əsasının yaranmasından bir il ərzində təqdim edilməlidir, əks halda müddəti bitmiş hesab olunur."
+    },
+    "section17": {
+      "title": "17. Mücbir Səbəb",
+      "content": "Biz öhdəliklərin yerinə yetirilməməsi və ya düzgün yerinə yetirilməməsi üçün məsuliyyət daşımırıq, əgər bu, təbii fəlakətlər, müharibələr, terror aktları, tətil, dövlət orqanlarının hərəkətləri, internet və ya telekommunikasiya şəbəkələrinin nasazlıqları, kiberhücumlar, pandemiyalar, həmçinin digər hallar daxil olmaqla, lakin bununla məhdudlaşmayaraq, mücbir səbəb halları ilə əlaqələndirilirsə, bizim ağlabatan nəzarətimizdən kənarda olan digər hallar."
+    },
+    "lastUpdated": "Son yeniləmə",
+    "agree": "Mən razıyam",
+    "agreeLink": "istifadə qaydalarına və məxfilik siyasətinə",
+    "agreeRequired": "İstifadə qaydalarına razılıq tələb olunur"
   }
 }

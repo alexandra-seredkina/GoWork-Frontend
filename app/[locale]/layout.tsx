@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import { routing, isSupportedLocale } from '@/i18n/routing';
 import { QueryProvider } from '@/src/providers/QueryProvider';
 import { ToastProvider } from '@/src/providers/ToastProvider';
+import { Header } from '@/components/Header';
 
 const interSans = Inter({ variable: '--font-geist-sans', subsets: ['latin', 'cyrillic'] });
 const jetbrainsMono = JetBrains_Mono({ variable: '--font-geist-mono', subsets: ['latin', 'cyrillic'] });
@@ -36,7 +37,10 @@ export default async function LocaleLayout({
       <body className={`${interSans.variable} ${jetbrainsMono.variable} antialiased overflow-x-hidden`}>
         <QueryProvider>
           <NextIntlClientProvider messages={messages}>
-            <ToastProvider>{children}</ToastProvider>
+            <ToastProvider>
+              <Header />
+              {children}
+            </ToastProvider>
           </NextIntlClientProvider>
         </QueryProvider>
       </body>

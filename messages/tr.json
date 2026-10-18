@@ -19,5 +19,204 @@
     "previous": "Önceki",
     "next": "Sonraki",
     "pageOf": "Sayfa {page} / {totalPages}"
+  },
+  "landing": {
+    "hero": {
+      "title": "Hayalinizdeki işi veya mükemmel adayı bulun",
+      "subtitle": "Gürcistan ve bölge için çok dilli iş pazarı",
+      "ctaBusiness": "İşverenler için",
+      "ctaCandidate": "İş arayanlar için"
+    },
+    "forBusiness": {
+      "title": "İşletmeler için",
+      "subtitle": "En iyi yetenekleri hızlı ve verimli bir şekilde bulun",
+      "feature1": {
+        "title": "Geniş erişim",
+        "description": "Farklı ülkelerden ve kültürlerden binlerce adaya erişim"
+      },
+      "feature2": {
+        "title": "Akıllı arama",
+        "description": "Becerilere ve deneyime göre AI destekli aday eşleştirme"
+      },
+      "feature3": {
+        "title": "Kolay yönetim",
+        "description": "İş ilanları yayınlama ve başvuruları görüntüleme için kullanışlı pano"
+      },
+      "feature4": {
+        "title": "Çok dilli",
+        "description": "Adaylarla kendi dillerinde iletişim kurun"
+      }
+    },
+    "forCandidates": {
+      "title": "İş arayanlar için",
+      "subtitle": "Size uygun bir iş bulun",
+      "feature1": {
+        "title": "Binlerce iş",
+        "description": "Doğrulanmış işverenlerden güncel teklifler"
+      },
+      "feature2": {
+        "title": "Kişiselleştirme",
+        "description": "Profilinize göre iş önerileri"
+      },
+      "feature3": {
+        "title": "Basitlik",
+        "description": "Dakikalar içinde profil oluşturun ve teklifler almaya başlayın"
+      },
+      "feature4": {
+        "title": "Çok dilli",
+        "description": "7 dilde arayüz ve iş ilanları"
+      }
+    },
+    "features": {
+      "title": "Neden GoWork seçilmeli",
+      "feature1": {
+        "title": "Hızlı arama",
+        "description": "Dakikalar içinde iş veya aday bulun"
+      },
+      "feature2": {
+        "title": "Güvenlik",
+        "description": "Doğrulanmış işverenler ve kişisel veri koruması"
+      },
+      "feature3": {
+        "title": "Destek",
+        "description": "İş arama veya işe alma sürecinin her aşamasında yardım"
+      }
+    },
+    "cta": {
+      "title": "Başlamaya hazır mısınız?",
+      "subtitle": "Zaten iş veya çalışan bulan binlerce kullanıcıya katılın",
+      "button": "Şimdi başla"
+    },
+    "statistics": {
+      "title": "GoWork rakamlarla",
+      "subtitle": "İnsanların iş bulmasına ve şirketlerin yetenek bulmasına yardımcı oluyoruz",
+      "stat1": "Aktif kullanıcı",
+      "stat2": "İş ilanı",
+      "stat3": "Şirket",
+      "stat4": "Dil"
+    },
+    "testimonials": {
+      "title": "Kullanıcılarımız ne diyor",
+      "subtitle": "Zaten iş veya çalışan bulanlardan gerçek yorumlar",
+      "testimonial1": {
+        "name": "Maria Petrova",
+        "role": "UX Tasarımcı",
+        "text": "Bir hafta içinde hayalimdeki işi buldum! Platform çok kullanışlı, özellikle çok dilli arayüz. Herkese tavsiye ederim!"
+      },
+      "testimonial2": {
+        "name": "Dmitry Ivanov",
+        "role": "İK Müdürü",
+        "text": "Yetenek bulmak için harika bir hizmet. AI eşleştirme gerçekten işe yarıyor - 3 günde mükemmel adayı bulduk."
+      },
+      "testimonial3": {
+        "name": "Anna Smirnova",
+        "role": "Frontend Geliştirici",
+        "text": "Gürcistan'a taşındım ve GoWork sayesinde hızlıca iş buldum. Çok dilli destek gerçekten hayat kurtarıcı!"
+      }
+    },
+    "faq": {
+      "title": "Sık sorulan sorular",
+      "subtitle": "GoWork hakkında bilmeniz gereken her şey",
+      "q1": {
+        "question": "Platformu kullanmanın maliyeti nedir?",
+        "answer": "İş arayanlar için temel kullanım ücretsizdir. İşverenler için şirket ihtiyaçlarına bağlı olarak çeşitli fiyatlandırma planları mevcuttur."
+      },
+      "q2": {
+        "question": "Platform hangi dillerde mevcut?",
+        "answer": "GoWork 6 dili destekler: İngilizce, Rusça, Azerice, Ukraynaca, Arapça ve Türkçe."
+      },
+      "q3": {
+        "question": "AI aday eşleştirmesi nasıl çalışır?",
+        "answer": "Sistemimiz en uygun adayları bulmak için becerileri, iş deneyimini ve iş gereksinimlerini analiz eder. Bu zaman kazandırır ve işe alım kalitesini artırır."
+      },
+      "q4": {
+        "question": "Kişisel verilerim güvende mi?",
+        "answer": "Evet, veri güvenliğine ciddi şekilde önem veriyoruz. Tüm kişisel veriler korunur ve uluslararası veri koruma standartlarına uygun olarak işlenir."
+      },
+      "q5": {
+        "question": "Platformu mobil cihazda kullanabilir miyim?",
+        "answer": "Evet, web sitemiz mobil cihazlar için tamamen optimize edilmiştir. Gelecekte iOS ve Android için mobil uygulamalar yayınlamayı planlıyoruz."
+      }
+    }
+  },
+  "terms": {
+    "title": "Kullanım Koşulları ve Gizlilik Politikası",
+    "section1": {
+      "title": "1. Genel Hükümler",
+      "content": "Bu Kullanım Koşulları ve Gizlilik Politikası (bundan sonra \"Koşullar\") GoWork (bundan sonra \"Hizmet\", \"biz\") ile platform kullanıcıları (bundan sonra \"Kullanıcı\", \"siz\") arasındaki ilişkileri düzenler. Hizmetimizi kullanarak bu Koşulları kabul etmiş olursunuz."
+    },
+    "section2": {
+      "title": "2. Kişisel Verilerin Toplanması ve İşlenmesi",
+      "content": "Aşağıdaki kişisel verileri topluyor ve işliyoruz:",
+      "item1": "İletişim bilgileri: e-posta, telefon",
+      "item2": "Mesleki bilgiler: özgeçmiş, iş deneyimi, beceriler, eğitim",
+      "item3": "Kimlik doğrulama verileri: şifre (şifrelenmiş formatta)",
+      "item4": "Teknik veriler: IP adresi, tarayıcı türü, cihaz verileri",
+      "item5": "Kullanım verileri: arama geçmişi, iş başvuruları, platform ile etkileşim"
+    },
+    "section3": {
+      "title": "3. Veri İşleme Amaçları",
+      "content": "Kişisel veriler şu amaçlarla işlenir: platform hizmetlerinin sağlanması, iş ilanları ve adayların eşleştirilmesi, işverenler ve iş arayanlar arasında iletişim, hizmet kalitesinin iyileştirilmesi, platform güvenliğinin sağlanması, yasal yükümlülüklerin yerine getirilmesi."
+    },
+    "section4": {
+      "title": "4. İşlemenin Hukuki Dayanakları",
+      "content": "Kişisel verilerin işlenmesi şu dayanaklarla gerçekleştirilir: kullanıcının onayı, sözleşmenin yerine getirilmesi gerekliliği, yasal yükümlülüklerin yerine getirilmesi, hizmetin meşru çıkarları."
+    },
+    "section5": {
+      "title": "5. Verilerin Üçüncü Taraflara Aktarılması",
+      "content": "Kişisel verileri üçüncü taraflara aktarmıyoruz, ancak şu durumlar hariç: hizmetlerin sağlanması için gerekli olduğunda (örneğin, iş başvurusu yapıldığında işverenlere), yasa gereği, açık onayınızla."
+    },
+    "section6": {
+      "title": "6. Veri Saklama",
+      "content": "Kişisel veriler kullanıcı hesabının geçerli olduğu süre boyunca ve yasal yükümlülükleri yerine getirmek için gerekli süre boyunca saklanır. Hesap silindikten sonra veriler 30 gün içinde silinir, yasayla saklamak zorunda olduğumuz veriler hariç."
+    },
+    "section7": {
+      "title": "7. Kullanıcı Hakları",
+      "content": "Şu haklara sahipsiniz: kişisel verileriniz hakkında bilgi alma, yanlış verilerin düzeltilmesini talep etme, verilerin silinmesini talep etme, veri işlemeye itiraz etme, veri işleme onayını geri çekme, verilerinizin yapılandırılmış formatta bir kopyasını alma."
+    },
+    "section8": {
+      "title": "8. Veri Güvenliği",
+      "content": "Kişisel verileri yetkisiz erişim, değişiklik, ifşa veya yok etmeden korumak için teknik ve organizasyonel önlemler uyguluyoruz. Şifreler şifrelenmiş formatta saklanır. Güvenli bağlantı (HTTPS) kullanılır."
+    },
+    "section9": {
+      "title": "9. Hizmet Kullanımı",
+      "content": "Kullanıcı şunları taahhüt eder: doğru bilgi sağlamak, hizmeti yasadışı amaçlar için kullanmamak, yanlış veya yanıltıcı bilgi yayınlamamak, diğer kullanıcıların haklarına saygı göstermek, istihdam ve kişisel veri koruma mevzuatına uymak."
+    },
+    "section10": {
+      "title": "10. İletişim",
+      "content": "Kişisel veri işleme ve hizmet kullanımı ile ilgili sorular için platformdaki geri bildirim formu aracılığıyla veya iletişim bilgilerinde belirtilen e-posta adresi ile bizimle iletişime geçebilirsiniz."
+    },
+    "section11": {
+      "title": "11. Sorumluluk Sınırlaması",
+      "content": "Hizmet \"olduğu gibi\" herhangi bir garanti olmadan, açık veya zımni olarak sağlanır. Şunlardan sorumlu değiliz: kullanıcılar tarafından yayınlanan bilgilerin doğruluğu, eksiksizliği veya güncelliği; hizmetin kullanımından veya kullanılamamasından kaynaklanan doğrudan veya dolaylı herhangi bir kayıp; işverenler ve adaylar dahil üçüncü tarafların eylemleri; platformda yayınlanan bilgilere dayanarak alınan kararlar. Hizmetin maksimum sorumluluğu, kullanıcının son 12 ay içinde platform kullanımı için ödediği tutarla veya 100 ABD doları ile sınırlıdır, hangisi daha azsa."
+    },
+    "section12": {
+      "title": "12. Garanti Reddi",
+      "content": "Şunları garanti etmiyoruz: hizmetin kesintisiz çalışması; hata veya arıza olmaması; hizmetin kullanıcının belirli gereksinimlerine uygunluğu; platform aracılığıyla iş bulma veya işe alma başarısı; kullanıcılar tarafından yayınlanan bilgilerin doğruluğu. Kullanıcı hizmeti kendi riski altında kullanır."
+    },
+    "section13": {
+      "title": "13. Kullanıcı İçeriği",
+      "content": "Kullanıcılar tarafından yayınlanan içerikten, özgeçmişler, iş tanımları, fotoğraflar ve diğer bilgiler dahil olmak üzere sorumlu değiliz. Kullanıcılar yayınladıkları içerikten tamamen sorumludur ve yayınlama haklarına sahip olduklarını garanti eder. Bu Koşulları veya mevzuatı ihlal eden herhangi bir içeriği önceden bildirimde bulunmadan silme hakkını saklı tutarız."
+    },
+    "section14": {
+      "title": "14. Koşul Değişiklikleri",
+      "content": "Bu Koşulları herhangi bir zamanda önceden bildirimde bulunmadan değiştirme, ekleme veya sona erdirme hakkını saklı tutarız. Değişiklikler platformda yayınlandığı andan itibaren yürürlüğe girer. Değişikliklerden sonra hizmeti kullanmaya devam etmeniz yeni koşulları kabul ettiğiniz anlamına gelir. Değişiklikleri kabul etmiyorsanız, hizmeti kullanmayı bırakmalı ve hesabınızı silmelisiniz."
+    },
+    "section15": {
+      "title": "15. Erişimin Sonlandırılması",
+      "content": "Kullanıcının hizmete erişimini, kendi takdirimize bağlı olarak ve neden göstermeksizin, herhangi bir zamanda askıya alma veya sonlandırma, hesabı ve tüm ilgili içeriği silme hakkını saklı tutarız, eğer kullanıcı bu Koşulları, mevzuatı ihlal ederse veya diğer kullanıcıların haklarını veya platform güvenliğini korumak için gerekliyse."
+    },
+    "section16": {
+      "title": "16. Tahkim ve Uygulanacak Hukuk",
+      "content": "Bu Koşullardan kaynaklanan veya hizmetin kullanımıyla ilgili herhangi bir uyuşmazlık, şirketin kayıtlı olduğu yargı bölgesinde geçerli tahkim kurallarına göre zorunlu tahkim yoluyla çözülecektir. Kullanıcı jüri hakkından feragat eder ve bireysel tahkimi kabul eder. Bu Koşullara şirketin kayıtlı olduğu yargı bölgesinin mevzuatı uygulanır. Herhangi bir dava, dava nedeninin ortaya çıkmasından itibaren bir yıl içinde açılmalıdır, aksi takdirde zamanaşımına uğrar."
+    },
+    "section17": {
+      "title": "17. Mücbir Sebepler",
+      "content": "Makul kontrolümüz dışındaki koşullardan kaynaklanan, ancak bunlarla sınırlı olmayan, doğal afetler, savaşlar, terör eylemleri, grevler, devlet organlarının eylemleri, internet veya telekomünikasyon ağlarının arızaları, siber saldırılar, pandemiler dahil mücbir sebepler nedeniyle yükümlülüklerin yerine getirilmemesi veya uygun şekilde yerine getirilmemesinden sorumlu değiliz."
+    },
+    "lastUpdated": "Son güncelleme",
+    "agree": "Kabul ediyorum",
+    "agreeLink": "kullanım koşullarını ve gizlilik politikasını",
+    "agreeRequired": "Kullanım koşullarını kabul etmeniz gerekiyor"
   }
 }

@@ -19,5 +19,204 @@
     "previous": "Previous",
     "next": "Next",
     "pageOf": "Page {page} of {totalPages}"
+  },
+  "landing": {
+    "hero": {
+      "title": "Find your dream job or perfect candidate",
+      "subtitle": "Multilingual job marketplace for Georgia and the region",
+      "ctaBusiness": "For employers",
+      "ctaCandidate": "For job seekers"
+    },
+    "forBusiness": {
+      "title": "For business",
+      "subtitle": "Find the best talent quickly and efficiently",
+      "feature1": {
+        "title": "Wide reach",
+        "description": "Access thousands of candidates from different countries and cultures"
+      },
+      "feature2": {
+        "title": "Smart search",
+        "description": "AI-powered candidate matching by skills and experience"
+      },
+      "feature3": {
+        "title": "Easy management",
+        "description": "Convenient dashboard for posting jobs and viewing applications"
+      },
+      "feature4": {
+        "title": "Multilingual",
+        "description": "Communicate with candidates in their native language"
+      }
+    },
+    "forCandidates": {
+      "title": "For job seekers",
+      "subtitle": "Find a job that suits you",
+      "feature1": {
+        "title": "Thousands of jobs",
+        "description": "Current offers from verified employers"
+      },
+      "feature2": {
+        "title": "Personalization",
+        "description": "Job recommendations based on your profile"
+      },
+      "feature3": {
+        "title": "Simplicity",
+        "description": "Create a profile in minutes and start receiving offers"
+      },
+      "feature4": {
+        "title": "Multilingual",
+        "description": "Interface and jobs in 7 languages"
+      }
+    },
+    "features": {
+      "title": "Why choose GoWork",
+      "feature1": {
+        "title": "Fast search",
+        "description": "Find jobs or candidates in minutes"
+      },
+      "feature2": {
+        "title": "Security",
+        "description": "Verified employers and personal data protection"
+      },
+      "feature3": {
+        "title": "Support",
+        "description": "Help at all stages of job search or recruitment"
+      }
+    },
+    "cta": {
+      "title": "Ready to start?",
+      "subtitle": "Join thousands of users who have already found jobs or employees",
+      "button": "Get started"
+    },
+    "statistics": {
+      "title": "GoWork in numbers",
+      "subtitle": "We help people find jobs and companies find talent",
+      "stat1": "Active users",
+      "stat2": "Job openings",
+      "stat3": "Companies",
+      "stat4": "Languages"
+    },
+    "testimonials": {
+      "title": "What our users say",
+      "subtitle": "Real reviews from those who have already found jobs or employees",
+      "testimonial1": {
+        "name": "Maria Petrova",
+        "role": "UX Designer",
+        "text": "Found my dream job in a week! The platform is very convenient, especially the multilingual interface. I recommend it to everyone!"
+      },
+      "testimonial2": {
+        "name": "Dmitry Ivanov",
+        "role": "HR Manager",
+        "text": "Great service for finding talent. AI matching really works - found the perfect candidate in 3 days."
+      },
+      "testimonial3": {
+        "name": "Anna Smirnova",
+        "role": "Frontend Developer",
+        "text": "Moved to Georgia and quickly found a job thanks to GoWork. Support in multiple languages is a lifesaver!"
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "subtitle": "Everything you need to know about GoWork",
+      "q1": {
+        "question": "How much does it cost to use the platform?",
+        "answer": "Basic use for job seekers is free. For employers, various pricing plans are available depending on company needs."
+      },
+      "q2": {
+        "question": "What languages is the platform available in?",
+        "answer": "GoWork supports 6 languages: English, Russian, Azerbaijani, Ukrainian, Arabic, and Turkish."
+      },
+      "q3": {
+        "question": "How does AI candidate matching work?",
+        "answer": "Our system analyzes skills, work experience, and job requirements to find the most suitable candidates. This saves time and improves hiring quality."
+      },
+      "q4": {
+        "question": "Is my personal data safe?",
+        "answer": "Yes, we take data security seriously. All personal data is protected and processed in accordance with international data protection standards."
+      },
+      "q5": {
+        "question": "Can I use the platform on a mobile device?",
+        "answer": "Yes, our website is fully optimized for mobile devices. In the future, we plan to release mobile apps for iOS and Android."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Use and Privacy Policy",
+    "section1": {
+      "title": "1. General Provisions",
+      "content": "These Terms of Use and Privacy Policy (hereinafter referred to as \"Terms\") govern the relationship between GoWork (hereinafter referred to as \"Service\", \"we\") and platform users (hereinafter referred to as \"User\", \"you\"). By using our service, you agree to these Terms."
+    },
+    "section2": {
+      "title": "2. Collection and Processing of Personal Data",
+      "content": "We collect and process the following personal data:",
+      "item1": "Contact information: email, phone",
+      "item2": "Professional information: resume, work experience, skills, education",
+      "item3": "Authentication data: password (encrypted)",
+      "item4": "Technical data: IP address, browser type, device data",
+      "item5": "Usage data: search history, job applications, platform interactions"
+    },
+    "section3": {
+      "title": "3. Purposes of Data Processing",
+      "content": "Personal data is processed for: providing platform services, matching jobs and candidates, communication between employers and job seekers, improving service quality, ensuring platform security, fulfilling legal obligations."
+    },
+    "section4": {
+      "title": "4. Legal Basis for Processing",
+      "content": "Personal data processing is based on: user consent, necessity for contract performance, compliance with legal obligations, legitimate interests of the service."
+    },
+    "section5": {
+      "title": "5. Data Transfer to Third Parties",
+      "content": "We do not transfer personal data to third parties, except in cases: when necessary to provide services (e.g., to employers when applying for a job), as required by law, with your explicit consent."
+    },
+    "section6": {
+      "title": "6. Data Storage",
+      "content": "Personal data is stored for the duration of the user account and for the period necessary to fulfill legal obligations. After account deletion, data is deleted within 30 days, except for data we are required to retain by law."
+    },
+    "section7": {
+      "title": "7. User Rights",
+      "content": "You have the right to: receive information about your personal data, request correction of inaccurate data, request data deletion, object to data processing, withdraw consent to data processing, receive a copy of your data in a structured format."
+    },
+    "section8": {
+      "title": "8. Data Security",
+      "content": "We apply technical and organizational measures to protect personal data from unauthorized access, alteration, disclosure, or destruction. Passwords are stored encrypted. Secure connection (HTTPS) is used."
+    },
+    "section9": {
+      "title": "9. Service Use",
+      "content": "The user agrees to: provide accurate information, not use the service for illegal purposes, not publish false or misleading information, respect the rights of other users, comply with employment and personal data protection legislation."
+    },
+    "section10": {
+      "title": "10. Contacts",
+      "content": "For questions regarding personal data processing and service use, you can contact us through the feedback form on the platform or by email specified in the contacts."
+    },
+    "section11": {
+      "title": "11. Limitation of Liability",
+      "content": "The Service is provided \"as is\" without any warranties, express or implied. We are not liable for: the accuracy, completeness, or timeliness of information posted by users; any losses, direct or indirect, arising from the use or inability to use the service; actions of third parties, including employers and job seekers; any decisions made based on information posted on the platform. The maximum liability of the Service is limited to the amount paid by the user for using the platform in the last 12 months, or $100 USD, whichever is less."
+    },
+    "section12": {
+      "title": "12. Disclaimer of Warranties",
+      "content": "We do not guarantee: uninterrupted operation of the service; absence of errors or failures; compliance of the service with specific user requirements; success of employment or hiring through the platform; accuracy of information posted by users. The user uses the service at their own risk."
+    },
+    "section13": {
+      "title": "13. User Content",
+      "content": "We are not responsible for content posted by users, including resumes, job descriptions, photos, and other information. Users are solely responsible for posted content and guarantee that they have all necessary rights to publish it. We reserve the right to delete any content without prior notice if it violates these Terms or legislation."
+    },
+    "section14": {
+      "title": "14. Changes to Terms",
+      "content": "We reserve the right to change, supplement, or terminate these Terms at any time without prior notice. Changes take effect from the moment of their publication on the platform. Continued use of the service after changes means your agreement to the new terms. If you do not agree with the changes, you must stop using the service and delete your account."
+    },
+    "section15": {
+      "title": "15. Termination of Access",
+      "content": "We reserve the right at any time, at our sole discretion and without explanation, to suspend or terminate user access to the service, delete the account and all related content, if the user violates these Terms, legislation, or if it is necessary to protect the rights of other users or platform security."
+    },
+    "section16": {
+      "title": "16. Arbitration and Applicable Law",
+      "content": "Any disputes arising from these Terms or in connection with the use of the service shall be resolved through mandatory arbitration in accordance with the arbitration rules in force in the jurisdiction of the company's registration. The user waives the right to a jury trial and agrees to individual arbitration. These Terms are governed by the legislation of the jurisdiction of the company's registration. Any claims must be filed within one year from the date the cause of action arose, otherwise they are considered time-barred."
+    },
+    "section17": {
+      "title": "17. Force Majeure",
+      "content": "We are not liable for non-performance or improper performance of obligations if caused by force majeure circumstances, including but not limited to: natural disasters, wars, terrorist acts, strikes, actions of government agencies, failures of the internet or telecommunications networks, cyberattacks, pandemics, as well as other circumstances beyond our reasonable control."
+    },
+    "lastUpdated": "Last updated",
+    "agree": "I agree to the",
+    "agreeLink": "terms of use and privacy policy",
+    "agreeRequired": "You must agree to the terms of use"
   }
 }
