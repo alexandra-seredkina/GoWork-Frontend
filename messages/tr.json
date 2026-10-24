@@ -20,6 +20,32 @@
     "next": "Sonraki",
     "pageOf": "Sayfa {page} / {totalPages}"
   },
+  "auth": {
+    "login": "Giriş yap",
+    "register": "Kayıt ol",
+    "email": "E-posta",
+    "password": "Şifre",
+    "phone": "Telefon",
+    "optional": "İsteğe bağlı",
+    "loggingIn": "Giriş yapılıyor...",
+    "registering": "Kayıt olunuyor...",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten hesabınız var mı?",
+    "iAm": "Ben",
+    "candidate": "Aday",
+    "employer": "İşveren",
+    "or": "veya",
+    "loginWithGoogle": "Google ile giriş yap",
+    "loginWithFacebook": "Facebook ile giriş yap",
+    "registerWithGoogle": "Google ile kayıt ol",
+    "registerWithFacebook": "Facebook ile kayıt ol",
+    "emailPlaceholder": "ornek@email.com",
+    "passwordPlaceholder": "Şifrenizi girin",
+    "phonePlaceholder": "+90 (555) 123 45 67",
+    "oauthFailed": "Sosyal giriş başarısız oldu. Lütfen tekrar deneyin.",
+    "completingAuth": "Giriş tamamlanıyor...",
+    "passwordMinLength": "Şifre en az 8 karakter uzunluğunda olmalıdır."
+  },
   "landing": {
     "hero": {
       "title": "Hayalinizdeki işi veya mükemmel adayı bulun",

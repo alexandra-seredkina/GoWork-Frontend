@@ -18,7 +18,7 @@ export function CTA() {
           </p>
           <div className="mt-10">
             <Link
-              href="/terms"
+              href="/register"
               className="rounded-md bg-white px-8 py-3 text-base font-semibold text-black transition-all hover:scale-105 hover:bg-zinc-200 hover:shadow-xl"
             >
               {t('button')}

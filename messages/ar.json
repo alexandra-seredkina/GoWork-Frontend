@@ -20,6 +20,32 @@
     "next": "التالي",
     "pageOf": "صفحة {page} من {totalPages}"
   },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "phone": "الهاتف",
+    "optional": "اختياري",
+    "loggingIn": "جاري تسجيل الدخول...",
+    "registering": "جاري التسجيل...",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "iAm": "أنا",
+    "candidate": "مرشح",
+    "employer": "صاحب العمل",
+    "or": "أو",
+    "loginWithGoogle": "تسجيل الدخول باستخدام Google",
+    "loginWithFacebook": "تسجيل الدخول باستخدام Facebook",
+    "registerWithGoogle": "التسجيل باستخدام Google",
+    "registerWithFacebook": "التسجيل باستخدام Facebook",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "phonePlaceholder": "+966 (555) 123-4567",
+    "oauthFailed": "فشل تسجيل الدخول عبر الحساب الاجتماعي. يرجى المحاولة مرة أخرى.",
+    "completingAuth": "جاري إكمال تسجيل الدخول...",
+    "passwordMinLength": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل."
+  },
   "landing": {
     "hero": {
       "title": "ابحث عن وظيفة أحلامك أو المرشح المثالي",

@@ -20,6 +20,32 @@
     "next": "Вперёд",
     "pageOf": "Страница {page} из {totalPages}"
   },
+  "auth": {
+    "login": "Войти",
+    "register": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "phone": "Телефон",
+    "optional": "Необязательно",
+    "loggingIn": "Вход...",
+    "registering": "Регистрация...",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "iAm": "Я",
+    "candidate": "Соискатель",
+    "employer": "Работодатель",
+    "or": "или",
+    "loginWithGoogle": "Войти через Google",
+    "loginWithFacebook": "Войти через Facebook",
+    "registerWithGoogle": "Зарегистрироваться через Google",
+    "registerWithFacebook": "Зарегистрироваться через Facebook",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "Введите пароль",
+    "phonePlaceholder": "+7 (999) 123-45-67",
+    "oauthFailed": "Не удалось войти через соцсеть. Попробуйте снова или используйте email и пароль.",
+    "completingAuth": "Завершение авторизации...",
+    "passwordMinLength": "Пароль должен содержать не менее 8 символов."
+  },
   "landing": {
     "hero": {
       "title": "Найдите работу мечты или идеального кандидата",

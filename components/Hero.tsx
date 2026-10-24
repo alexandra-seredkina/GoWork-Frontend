@@ -22,13 +22,13 @@ export function Hero() {
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              href="/terms"
+              href="/register"
               className="w-full rounded-md bg-black px-8 py-3 text-base font-semibold text-white transition-all hover:scale-105 hover:bg-zinc-800 hover:shadow-lg dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200 sm:w-auto"
             >
               {t('ctaBusiness')}
             </Link>
             <Link
-              href="/terms"
+              href="/register"
               className="w-full rounded-md border-2 border-black bg-transparent px-8 py-3 text-base font-semibold text-black transition-all hover:scale-105 hover:bg-zinc-100 hover:shadow-lg dark:border-zinc-50 dark:text-zinc-50 dark:hover:bg-zinc-800 sm:w-auto"
             >
               {t('ctaCandidate')}

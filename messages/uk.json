@@ -20,6 +20,32 @@
     "next": "Далі",
     "pageOf": "Сторінка {page} з {totalPages}"
   },
+  "auth": {
+    "login": "Увійти",
+    "register": "Реєстрація",
+    "email": "Email",
+    "password": "Пароль",
+    "phone": "Телефон",
+    "optional": "Необов'язково",
+    "loggingIn": "Вхід...",
+    "registering": "Реєстрація...",
+    "noAccount": "Немає акаунту?",
+    "hasAccount": "Вже є акаунт?",
+    "iAm": "Я",
+    "candidate": "Суперечник",
+    "employer": "Роботодавець",
+    "or": "або",
+    "loginWithGoogle": "Увійти через Google",
+    "loginWithFacebook": "Увійти через Facebook",
+    "registerWithGoogle": "Зареєструватися через Google",
+    "registerWithFacebook": "Зареєструватися через Facebook",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "Введіть пароль",
+    "phonePlaceholder": "+380 (99) 123-45-67",
+    "oauthFailed": "Не вдалося увійти через соцмережу. Спробуйте ще раз.",
+    "completingAuth": "Завершення авторизації...",
+    "passwordMinLength": "Пароль має містити щонайменше 8 символів."
+  },
   "landing": {
     "hero": {
       "title": "Знайдіть роботу мрії або ідеального кандидата",

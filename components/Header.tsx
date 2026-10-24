@@ -10,6 +10,7 @@ import {
   useRouter,
   type AppLocale,
 } from '@/i18n/routing';
+import { useAuth } from '@/src/hooks/useAuth';
 import { Sun, Moon } from 'lucide-react';
 import Image from 'next/image';
 
@@ -34,6 +35,7 @@ export function Header() {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const { isAuthenticated, user, logout } = useAuth();
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
   useEffect(() => {
@@ -67,6 +69,9 @@ export function Header() {
     },
     [locale, pathname, router],
   );
+
+  const navLinkClass =
+    'text-sm font-medium text-zinc-600 transition-colors hover:text-black dark:text-zinc-400 dark:hover:text-zinc-50';
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/95 backdrop-blur dark:border-zinc-800 dark:bg-zinc-900/95">
       <div className="container mx-auto flex items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
@@ -79,6 +84,29 @@ export function Header() {
         </Link>
 
         <nav aria-label="Main navigation" className="flex items-center gap-5">
+          {isAuthenticated ? (
+            <>
+              <button
+                type="button"
+                onClick={() => void logout()}
+                className={`cursor-pointer ${navLinkClass}`}
+              >
+                {t('logout')}
+              </button>
+            </>
+          ) : (
+            <>
+              <Link href="/login" className={navLinkClass}>
+                {t('login')}
+              </Link>
+              <Link
+                href="/register"
+                className="rounded-md bg-black px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
+              >
+                {t('register')}
+              </Link>
+            </>
+          )}
           <div className="flex items-center gap-2 border-l border-zinc-200 pl-4 dark:border-zinc-800">
             <button
               type="button"

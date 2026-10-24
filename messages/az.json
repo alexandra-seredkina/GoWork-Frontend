@@ -20,6 +20,32 @@
     "next": "Növbəti",
     "pageOf": "Səhifə {page} / {totalPages}"
   },
+  "auth": {
+    "login": "Daxil ol",
+    "register": "Qeydiyyat",
+    "email": "Email",
+    "password": "Şifrə",
+    "phone": "Telefon",
+    "optional": "İstəyə bağlı",
+    "loggingIn": "Daxil olunur...",
+    "registering": "Qeydiyyatdan keçirilir...",
+    "noAccount": "Hesabınız yoxdur?",
+    "hasAccount": "Artıq hesabınız var?",
+    "iAm": "Mən",
+    "candidate": "Namizəd",
+    "employer": "İşəgötürən",
+    "or": "və ya",
+    "loginWithGoogle": "Google ilə daxil ol",
+    "loginWithFacebook": "Facebook ilə daxil ol",
+    "registerWithGoogle": "Google ilə qeydiyyatdan keç",
+    "registerWithFacebook": "Facebook ilə qeydiyyatdan keç",
+    "emailPlaceholder": "example@email.com",
+    "passwordPlaceholder": "Şifrənizi daxil edin",
+    "phonePlaceholder": "+994 (50) 123-45-67",
+    "oauthFailed": "Sosial şəbəkə ilə giriş uğursuz oldu. Yenidən cəhd edin.",
+    "completingAuth": "Giriş tamamlanır...",
+    "passwordMinLength": "Şifrə ən azı 8 simvoldan ibarət olmalıdır."
+  },
   "landing": {
     "hero": {
       "title": "Arzuladığınız işi və ya mükəmməl namizədi tapın",
