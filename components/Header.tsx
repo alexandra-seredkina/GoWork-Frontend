@@ -86,6 +86,9 @@ export function Header() {
         <nav aria-label="Main navigation" className="flex items-center gap-5">
           {isAuthenticated ? (
             <>
+              <Link href="/profile" className={navLinkClass}>
+                {t('profile')}
+              </Link>
               <button
                 type="button"
                 onClick={() => void logout()}

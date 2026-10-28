@@ -29,7 +29,7 @@ export default function RegisterPage() {
 
   useEffect(() => {
     if (isAuthenticated && user) {
-      router.replace('/');
+      router.replace('/profile');
     }
   }, [isAuthenticated, user, router]);
 

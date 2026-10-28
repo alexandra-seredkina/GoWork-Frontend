@@ -26,7 +26,7 @@ function AuthCallbackContent() {
       if (!active) return;
 
       if (hydratedUser) {
-        const target = '/';
+        const target = '/profile';
         router.replace(target);
         router.refresh();
       } else {
