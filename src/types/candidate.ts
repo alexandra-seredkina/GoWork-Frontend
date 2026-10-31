@@ -1,5 +1,5 @@
 import type { City, Country } from '@/src/lib/locations-api';
-import type { Currency } from '@/src/types/common';
+import type { Currency } from '@/src/types/resume';
 
 export interface CandidateProfile {
   id: string;

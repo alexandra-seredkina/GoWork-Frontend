@@ -330,5 +330,152 @@
     "agree": "I agree to the",
     "agreeLink": "terms of use and privacy policy",
     "agreeRequired": "You must agree to the terms of use"
+  },
+  "resume": {
+    "list": {
+      "title": "My Resumes",
+      "createNew": "Create Resume",
+      "empty": "You don't have any resumes yet",
+      "createFirst": "Create Your First Resume",
+      "edit": "Edit",
+      "clone": "Clone",
+      "delete": "Delete",
+      "copy": "Copy",
+      "confirmDelete": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+      "deleteError": "Error deleting resume. Please try again.",
+      "cloneError": "Error cloning resume. Please try again."
+    },
+    "title": "Title",
+    "titlePlaceholder": "Sales Manager",
+    "specialization": "Specialization",
+    "specializationPlaceholder": "Web Development",
+    "summary": "Summary",
+    "summaryPlaceholder": "Experienced developer with 5+ years of experience in building modern web applications...",
+    "salary": "Salary",
+    "salaryInAllCurrencies": "Salary in all currencies:",
+    "converting": "converting",
+    "salaryMin": "Minimum Salary",
+    "salaryMax": "Maximum Salary",
+    "currency": "Currency",
+    "location": "Location",
+    "experienceYears": "Years of Experience",
+    "years": "years",
+    "year": "year",
+    "month": "month",
+    "months": "months",
+    "and": "and",
+    "lessThanMonth": "Less than a month",
+    "skills": {
+      "title": "Skills",
+      "searchPlaceholder": "Search for skills...",
+      "removeSkill": "Remove skill",
+      "level": "Skill level"
+    },
+    "skillLevel": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "expert": "Expert"
+    },
+    "skillRequirement": {
+      "required": "Required",
+      "optional": "Optional"
+    },
+    "experience": {
+      "title": "Work Experience",
+      "add": "Add Experience",
+      "blockTitle": "Experience {number}",
+      "company": "Company",
+      "companyPlaceholder": "Google Inc.",
+      "position": "Position",
+      "positionPlaceholder": "Senior Frontend Developer",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "description": "Description",
+      "totalExperience": "Total Experience"
+    },
+    "education": {
+      "title": "Education",
+      "add": "Add Education",
+      "blockTitle": "Education {number}",
+      "institution": "Institution",
+      "institutionPlaceholder": "Tbilisi State University",
+      "degree": "Degree",
+      "degreePlaceholder": "Bachelor's Degree",
+      "field": "Field of Study",
+      "fieldPlaceholder": "Computer Science",
+      "startDate": "Start Date",
+      "endDate": "End Date"
+    },
+    "languages": {
+      "title": "Languages",
+      "add": "Add Language",
+      "language": "Language"
+    },
+    "languageLevel": {
+      "basic": "Basic",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "native": "Native"
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "hidden": "Hidden",
+      "archived": "Archived"
+    },
+    "visibility": {
+      "public_search": "Public Search",
+      "private_link": "Private Link",
+      "hidden_from_companies": "Hidden from Companies"
+    },
+    "employmentType": {
+      "full_time": "Full Time",
+      "part_time": "Part Time",
+      "contract": "Contract",
+      "freelance": "Freelance",
+      "internship": "Internship"
+    },
+    "schedule": {
+      "full_time": "Full Time",
+      "part_time": "Part Time",
+      "flexible": "Flexible",
+      "remote": "Remote",
+      "hybrid": "Hybrid"
+    },
+    "details": "Details",
+    "metadata": "Metadata",
+    "created": "Created",
+    "updated": "Updated",
+    "present": "Present",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "form": {
+      "title": "Resume",
+      "basicInfo": "Basic Information",
+      "salaryLocation": "Salary & Location",
+      "employmentDetails": "Employment Details",
+      "employmentTypeLabel": "Employment Type",
+      "scheduleLabel": "Schedule",
+      "selectCurrency": "Select Currency",
+      "selectEmploymentType": "Select Employment Type",
+      "selectSchedule": "Select Schedule",
+      "selectLocation": "Select Location",
+      "expectedSalary": "Expected Salary",
+      "multiSelectHint": "Hold Ctrl (Cmd on Mac) to select multiple options",
+      "save": "Save Resume",
+      "saving": "Saving...",
+      "error": "Error saving resume. Please try again.",
+      "visibilityTitle": "Resume visibility",
+      "visibilityDescription": "Choose whether this resume is visible to other users on the site.",
+      "visibilityVisible": "Visible to site users",
+      "visibilityVisibleHint": "Recruiters will be able to view this resume and find you in the candidates list.",
+      "visibilityHidden": "Hidden",
+      "visibilityHiddenHint": "The resume will only be visible to you. Other users will not be able to open it.",
+      "invalidDateRange": "End date cannot be earlier than start date.",
+      "deleteTitle": "Delete Resume",
+      "confirmDeleteResume": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+      "deleteButton": "Delete"
+    }
   }
 }

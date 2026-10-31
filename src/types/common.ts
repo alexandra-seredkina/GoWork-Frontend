@@ -29,14 +29,3 @@ export function normalizePaginated<T>(
     totalPages: typeof data.totalPages === 'number' ? data.totalPages : 0,
   };
 }
-
-export enum Currency {
-  USD = 'USD',
-  EUR = 'EUR',
-  GEL = 'GEL',
-  RUB = 'RUB',
-  TRY = 'TRY',
-  AMD = 'AMD',
-  AZN = 'AZN',
-  UAH = 'UAH',
-}

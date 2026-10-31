@@ -330,5 +330,152 @@
     "agree": "Mən razıyam",
     "agreeLink": "istifadə qaydalarına və məxfilik siyasətinə",
     "agreeRequired": "İstifadə qaydalarına razılıq tələb olunur"
+  },
+  "resume": {
+    "list": {
+      "title": "Mənim CV-lərim",
+      "createNew": "CV yarat",
+      "empty": "Hələ CV-niz yoxdur",
+      "createFirst": "İlk CV-nizi yaradın",
+      "edit": "Redaktə et",
+      "clone": "Klonla",
+      "delete": "Sil",
+      "copy": "Kopyala",
+      "confirmDelete": "\"{title}\" CV-ni silmək istədiyinizə əminsiniz? Bu hərəkət geri qaytarıla bilməz.",
+      "deleteError": "CV-ni silərkən xəta. Yenidən cəhd edin.",
+      "cloneError": "CV-ni klonlayarkən xəta. Yenidən cəhd edin."
+    },
+    "title": "Başlıq",
+    "titlePlaceholder": "Satış meneceri",
+    "specialization": "İxtisas",
+    "specializationPlaceholder": "Veb inkişaf",
+    "summary": "Haqqında",
+    "summaryPlaceholder": "5+ il təcrübəsi olan təcrübəli developer müasir veb tətbiqlərin qurulmasında...",
+    "salary": "Maaş",
+    "salaryInAllCurrencies": "Bütün valyutalarda maaş:",
+    "converting": "çevrilir",
+    "salaryMin": "Minimum maaş",
+    "salaryMax": "Maksimum maaş",
+    "currency": "Valyuta",
+    "location": "Yer",
+    "employmentType": {
+      "full_time": "Tam iş günü",
+      "part_time": "Qismən iş günü",
+      "contract": "Müqavilə",
+      "freelance": "Freelance",
+      "internship": "Stajirovka"
+    },
+    "schedule": {
+      "full_time": "Tam gün",
+      "part_time": "Qismən gün",
+      "flexible": "Çevik qrafik",
+      "remote": "Uzaqdan",
+      "hybrid": "Hibrid"
+    },
+    "experienceYears": "İş təcrübəsi",
+    "years": "il",
+    "year": "il",
+    "month": "ay",
+    "months": "ay",
+    "and": "və",
+    "lessThanMonth": "Bir aydan az",
+    "skills": {
+      "title": "Bacarıqlar",
+      "searchPlaceholder": "Bacarıq axtar...",
+      "removeSkill": "Bacarığı sil",
+      "level": "Bacarıq səviyyəsi"
+    },
+    "skillLevel": {
+      "beginner": "Başlanğıc",
+      "intermediate": "Orta",
+      "advanced": "Qabaqcıl",
+      "expert": "Ekspert"
+    },
+    "skillRequirement": {
+      "required": "Tələb olunur",
+      "optional": "İstəyə bağlı"
+    },
+    "experience": {
+      "title": "İş təcrübəsi",
+      "add": "Təcrübə əlavə et",
+      "blockTitle": "Təcrübə {number}",
+      "company": "Şirkət",
+      "companyPlaceholder": "Məhdud Məsuliyyətli Cəmiyyət",
+      "position": "Vəzifə",
+      "positionPlaceholder": "Senior Frontend Developer",
+      "startDate": "Başlama tarixi",
+      "endDate": "Bitmə tarixi",
+      "description": "Təsvir",
+      "totalExperience": "Ümumi təcrübə"
+    },
+    "education": {
+      "title": "Təhsil",
+      "add": "Təhsil əlavə et",
+      "blockTitle": "Təhsil {number}",
+      "institution": "Təhsil müəssisəsi",
+      "institutionPlaceholder": "Bakı Dövlət Universiteti",
+      "degree": "Dərəcə",
+      "degreePlaceholder": "Bakalavr",
+      "field": "İxtisas",
+      "fieldPlaceholder": "İnformatika",
+      "startDate": "Başlama tarixi",
+      "endDate": "Bitmə tarixi"
+    },
+    "languages": {
+      "title": "Dillər",
+      "add": "Dil əlavə et",
+      "language": "Dil"
+    },
+    "languageLevel": {
+      "basic": "Əsas",
+      "intermediate": "Orta",
+      "advanced": "Qabaqcıl",
+      "native": "Ana dili"
+    },
+    "status": {
+      "draft": "Qaralama",
+      "active": "Aktiv",
+      "hidden": "Gizli",
+      "archived": "Arxivdə"
+    },
+    "visibility": {
+      "public_search": "İctimai axtarış",
+      "private_link": "Şəxsi keçid",
+      "hidden_from_companies": "Şirkətlərdən gizli"
+    },
+    "details": "Detallar",
+    "metadata": "Metadata",
+    "created": "Yaradıldı",
+    "updated": "Yeniləndi",
+    "present": "Hazırkı vaxt",
+    "edit": "Redaktə et",
+    "loading": "Yüklənir...",
+    "form": {
+      "title": "CV",
+      "basicInfo": "Əsas məlumat",
+      "salaryLocation": "Maaş və yer",
+      "employmentDetails": "İş detalları",
+      "employmentTypeLabel": "İş növü",
+      "scheduleLabel": "İş qrafiki",
+      "selectCurrency": "Valyuta seçin",
+      "selectEmploymentType": "İş növü seçin",
+      "selectSchedule": "Qrafik seçin",
+      "selectLocation": "Yer seçin",
+      "expectedSalary": "Gözlənilən maaş",
+      "multiSelectHint": "Bir neçə seçim etmək üçün Ctrl (Mac-də Cmd) düyməsini basılı saxlayın",
+      "save": "CV-ni saxla",
+      "saving": "Saxlanılır...",
+      "error": "CV-ni saxlamaqda xəta. Yenidən cəhd edin.",
+      "visibilityTitle": "CV görünürlüyü",
+      "visibilityDescription": "Bu CV-nin saytdakı digər istifadəçilərə görünür olub-olmayacağını seçin.",
+      "visibilityVisible": "Sayt istifadəçilərinə görünür",
+      "visibilityVisibleHint": "İşə qəbul mütəxəssisləri bu CV-ni görüntüləyə bilər və sizi namizədlər siyahısında tapa bilər.",
+      "visibilityHidden": "Gizli",
+      "visibilityHiddenHint": "CV yalnız sizə görünür olacaq. Digər istifadəçilər onu aça bilməz.",
+      "invalidDateRange": "Bitmə tarixi başlama tarixindən əvvəl ola bilməz.",
+      "deleteTitle": "CV-ni sil",
+      "confirmDeleteResume": "\"{title}\" CV-ni silmək istədiyinizə əminsiniz?",
+      "deleteButton": "Sil"
+    }
   }
 }

@@ -330,5 +330,152 @@
     "agree": "Я погоджуюся з",
     "agreeLink": "правилами використання та політикою конфіденційності",
     "agreeRequired": "Необхідна згода з правилами використання"
+  },
+  "resume": {
+    "list": {
+      "title": "Мої резюме",
+      "createNew": "Створити резюме",
+      "empty": "У вас поки немає резюме",
+      "createFirst": "Створити перше резюме",
+      "edit": "Редагувати",
+      "clone": "Клонувати",
+      "delete": "Видалити",
+      "copy": "Копіювати",
+      "confirmDelete": "Ви впевнені, що хочете видалити \"{title}\"? Цю дію не можна скасувати.",
+      "deleteError": "Помилка при видаленні резюме. Спробуйте знову.",
+      "cloneError": "Помилка при клонуванні резюме. Спробуйте знову."
+    },
+    "title": "Назва",
+    "titlePlaceholder": "Менеджер з продажу",
+    "specialization": "Спеціалізація",
+    "specializationPlaceholder": "Веб-розробка",
+    "summary": "Про себе",
+    "summaryPlaceholder": "Досвідчений розробник з більш ніж 5 роками досвіду у створенні сучасних веб-додатків...",
+    "salary": "Зарплата",
+    "salaryInAllCurrencies": "Зарплата у всіх валютах:",
+    "converting": "конвертація",
+    "salaryMin": "Мінімальна зарплата",
+    "salaryMax": "Максимальна зарплата",
+    "currency": "Валюта",
+    "location": "Місцезнаходження",
+    "employmentType": {
+      "full_time": "Повна зайнятість",
+      "part_time": "Часткова зайнятість",
+      "contract": "Контракт",
+      "freelance": "Фріланс",
+      "internship": "Стажування"
+    },
+    "schedule": {
+      "full_time": "Повний день",
+      "part_time": "Неповний день",
+      "flexible": "Гнучкий графік",
+      "remote": "Віддалено",
+      "hybrid": "Гібридний"
+    },
+    "experienceYears": "Досвід роботи",
+    "years": "років",
+    "year": "рік",
+    "month": "місяць",
+    "months": "місяців",
+    "and": "і",
+    "lessThanMonth": "Менше місяця",
+    "skills": {
+      "title": "Навички",
+      "searchPlaceholder": "Пошук навичок...",
+      "removeSkill": "Видалити навичку",
+      "level": "Рівень навички"
+    },
+    "skillLevel": {
+      "beginner": "Початківець",
+      "intermediate": "Середній",
+      "advanced": "Просунутий",
+      "expert": "Експерт"
+    },
+    "skillRequirement": {
+      "required": "Обов'язково",
+      "optional": "Бажано"
+    },
+    "experience": {
+      "title": "Досвід роботи",
+      "add": "Додати досвід",
+      "blockTitle": "Досвід {number}",
+      "company": "Компанія",
+      "companyPlaceholder": "ТОВ \"Компанія\"",
+      "position": "Посада",
+      "positionPlaceholder": "Senior Frontend Developer",
+      "startDate": "Дата початку",
+      "endDate": "Дата закінчення",
+      "description": "Опис",
+      "totalExperience": "Загальний стаж"
+    },
+    "education": {
+      "title": "Освіта",
+      "add": "Додати освіту",
+      "blockTitle": "Освіта {number}",
+      "institution": "Навчальний заклад",
+      "institutionPlaceholder": "Київський національний університет",
+      "degree": "Ступінь",
+      "degreePlaceholder": "Бакалавр",
+      "field": "Спеціальність",
+      "fieldPlaceholder": "Комп'ютерні науки",
+      "startDate": "Дата початку",
+      "endDate": "Дата закінчення"
+    },
+    "languages": {
+      "title": "Мови",
+      "add": "Додати мову",
+      "language": "Мова"
+    },
+    "languageLevel": {
+      "basic": "Базовий",
+      "intermediate": "Середній",
+      "advanced": "Просунутий",
+      "native": "Рідна"
+    },
+    "status": {
+      "draft": "Чернетка",
+      "active": "Активно",
+      "hidden": "Приховано",
+      "archived": "В архіві"
+    },
+    "visibility": {
+      "public_search": "Публічний пошук",
+      "private_link": "Приватне посилання",
+      "hidden_from_companies": "Приховано від компаній"
+    },
+    "details": "Деталі",
+    "metadata": "Метадані",
+    "created": "Створено",
+    "updated": "Оновлено",
+    "present": "Настоящий час",
+    "edit": "Редагувати",
+    "loading": "Завантаження...",
+    "form": {
+      "title": "Резюме",
+      "basicInfo": "Основна інформація",
+      "salaryLocation": "Зарплата та місцезнаходження",
+      "employmentDetails": "Деталі зайнятості",
+      "employmentTypeLabel": "Тип зайнятості",
+      "scheduleLabel": "Графік роботи",
+      "selectCurrency": "Виберіть валюту",
+      "selectEmploymentType": "Виберіть тип зайнятості",
+      "selectSchedule": "Виберіть графік",
+      "selectLocation": "Вибрати місцезнаходження",
+      "expectedSalary": "Очікувана зарплата",
+      "multiSelectHint": "Утримуйте Ctrl (Cmd на Mac) для вибору кількох варіантів",
+      "save": "Зберегти резюме",
+      "saving": "Збереження...",
+      "error": "Помилка при збереженні резюме. Спробуйте знову.",
+      "visibilityTitle": "Видимість резюме",
+      "visibilityDescription": "Виберіть, чи буде це резюме видиме іншим користувачам сайту.",
+      "visibilityVisible": "Видиме користувачам сайту",
+      "visibilityVisibleHint": "Рекрутери зможуть переглядати це резюме та знаходити вас у списку кандидатів.",
+      "visibilityHidden": "Приховано",
+      "visibilityHiddenHint": "Резюме буде видиме лише вам. Інші користувачі не зможуть його відкрити.",
+      "invalidDateRange": "Дата завершення не може бути раніше дати початку.",
+      "deleteTitle": "Видалити резюме",
+      "confirmDeleteResume": "Ви впевнені, що хочете видалити резюме «{title}»?",
+      "deleteButton": "Видалити"
+    }
   }
 }

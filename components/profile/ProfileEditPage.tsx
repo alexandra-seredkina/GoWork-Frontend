@@ -12,7 +12,7 @@ import type { EmployerProfile } from '@/src/types/employer';
 import { User, Settings } from 'lucide-react';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { currenciesApi } from '@/src/lib/currencies-api';
-import type { Currency } from '@/src/types/common';
+import type { Currency } from '@/src/types/resume';
 import { profilesApi, type UserSettingsPayload } from '@/src/lib/profiles-api';
 import { useAuth } from '@/src/hooks/useAuth';
 import { useToast } from '@/src/providers/ToastProvider';

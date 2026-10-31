@@ -1,5 +1,5 @@
 import { apiRequest } from './api';
-import { Currency } from '@/src/types/common';
+import { Currency } from '@/src/types/resume';
 
 export interface CurrencyInfo {
   code: Currency;

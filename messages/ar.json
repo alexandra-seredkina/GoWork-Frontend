@@ -330,5 +330,152 @@
     "agree": "أوافق على",
     "agreeLink": "شروط الاستخدام وسياسة الخصوصية",
     "agreeRequired": "يجب الموافقة على شروط الاستخدام"
+  },
+  "resume": {
+    "list": {
+      "title": "سيرتي الذاتية",
+      "createNew": "إنشاء سيرة ذاتية",
+      "empty": "ليس لديك أي سير ذاتية بعد",
+      "createFirst": "إنشاء أول سيرة ذاتية",
+      "edit": "تعديل",
+      "clone": "استنساخ",
+      "delete": "حذف",
+      "copy": "نسخ",
+      "confirmDelete": "هل أنت متأكد أنك تريد حذف \"{title}\"؟ لا يمكن التراجع عن هذا الإجراء.",
+      "deleteError": "خطأ في حذف السيرة الذاتية. يرجى المحاولة مرة أخرى.",
+      "cloneError": "خطأ في استنساخ السيرة الذاتية. يرجى المحاولة مرة أخرى."
+    },
+    "title": "العنوان",
+    "titlePlaceholder": "مدير مبيعات",
+    "specialization": "التخصص",
+    "specializationPlaceholder": "تطوير الويب",
+    "summary": "نبذة",
+    "summaryPlaceholder": "مطور ذو خبرة تزيد عن 5 سنوات في بناء تطبيقات الويب الحديثة...",
+    "salary": "الراتب",
+    "salaryInAllCurrencies": "الراتب بجميع العملات:",
+    "converting": "تحويل",
+    "salaryMin": "الحد الأدنى للراتب",
+    "salaryMax": "الحد الأقصى للراتب",
+    "currency": "العملة",
+    "location": "الموقع",
+    "employmentType": {
+      "full_time": "دوام كامل",
+      "part_time": "دوام جزئي",
+      "contract": "عقد",
+      "freelance": "عمل حر",
+      "internship": "تدريب"
+    },
+    "schedule": {
+      "full_time": "دوام كامل",
+      "part_time": "دوام جزئي",
+      "flexible": "مرن",
+      "remote": "عن بُعد",
+      "hybrid": "هجين"
+    },
+    "experienceYears": "سنوات الخبرة",
+    "years": "سنوات",
+    "year": "سنة",
+    "month": "شهر",
+    "months": "أشهر",
+    "and": "و",
+    "lessThanMonth": "أقل من شهر",
+    "skills": {
+      "title": "المهارات",
+      "searchPlaceholder": "البحث عن المهارات...",
+      "removeSkill": "إزالة المهارة",
+      "level": "مستوى المهارة"
+    },
+    "skillLevel": {
+      "beginner": "مبتدئ",
+      "intermediate": "متوسط",
+      "advanced": "متقدم",
+      "expert": "خبير"
+    },
+    "skillRequirement": {
+      "required": "مطلوب",
+      "optional": "اختياري"
+    },
+    "experience": {
+      "title": "الخبرة العملية",
+      "add": "إضافة خبرة",
+      "blockTitle": "الخبرة {number}",
+      "company": "الشركة",
+      "companyPlaceholder": "شركة ذات مسؤولية محدودة",
+      "position": "المنصب",
+      "positionPlaceholder": "مطور واجهة أمامية أول",
+      "startDate": "تاريخ البدء",
+      "endDate": "تاريخ الانتهاء",
+      "description": "الوصف",
+      "totalExperience": "إجمالي الخبرة"
+    },
+    "education": {
+      "title": "التعليم",
+      "add": "إضافة تعليم",
+      "blockTitle": "التعليم {number}",
+      "institution": "المؤسسة التعليمية",
+      "institutionPlaceholder": "جامعة القاهرة",
+      "degree": "الدرجة",
+      "degreePlaceholder": "بكالوريوس",
+      "field": "المجال",
+      "fieldPlaceholder": "علوم الحاسوب",
+      "startDate": "تاريخ البدء",
+      "endDate": "تاريخ الانتهاء"
+    },
+    "languages": {
+      "title": "اللغات",
+      "add": "إضافة لغة",
+      "language": "اللغة"
+    },
+    "languageLevel": {
+      "basic": "أساسي",
+      "intermediate": "متوسط",
+      "advanced": "متقدم",
+      "native": "اللغة الأم"
+    },
+    "status": {
+      "draft": "مسودة",
+      "active": "نشط",
+      "hidden": "مخفي",
+      "archived": "مؤرشف"
+    },
+    "visibility": {
+      "public_search": "البحث العام",
+      "private_link": "رابط خاص",
+      "hidden_from_companies": "مخفي عن الشركات"
+    },
+    "details": "التفاصيل",
+    "metadata": "البيانات الوصفية",
+    "created": "تم الإنشاء",
+    "updated": "تم التحديث",
+    "present": "الحاضر",
+    "edit": "تعديل",
+    "loading": "جاري التحميل...",
+    "form": {
+      "title": "السيرة الذاتية",
+      "basicInfo": "المعلومات الأساسية",
+      "salaryLocation": "الراتب والموقع",
+      "employmentDetails": "تفاصيل التوظيف",
+      "employmentTypeLabel": "نوع التوظيف",
+      "scheduleLabel": "الجدول الزمني",
+      "selectCurrency": "اختر العملة",
+      "selectEmploymentType": "اختر نوع التوظيف",
+      "selectSchedule": "اختر الجدول",
+      "selectLocation": "اختر الموقع",
+      "expectedSalary": "الراتب المتوقع",
+      "multiSelectHint": "اضغط مع الاستمرار على Ctrl (Cmd على Mac) لتحديد خيارات متعددة",
+      "save": "حفظ السيرة الذاتية",
+      "saving": "جاري الحفظ...",
+      "error": "خطأ في حفظ السيرة الذاتية. يرجى المحاولة مرة أخرى.",
+      "visibilityTitle": "رؤية السيرة الذاتية",
+      "visibilityDescription": "اختر ما إذا كانت هذه السيرة الذاتية مرئية للمستخدمين الآخرين على الموقع.",
+      "visibilityVisible": "مرئي لمستخدمي الموقع",
+      "visibilityVisibleHint": "سيتمكن المسؤولون عن التوظيف من عرض هذه السيرة الذاتية والعثور عليك في قائمة المرشحين.",
+      "visibilityHidden": "مخفي",
+      "visibilityHiddenHint": "ستكون السيرة الذاتية مرئية لك فقط. لن يتمكن المستخدمون الآخرون من فتحها.",
+      "invalidDateRange": "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء.",
+      "deleteTitle": "حذف السيرة الذاتية",
+      "confirmDeleteResume": "هل أنت متأكد أنك تريد حذف \"{title}\"؟ لا يمكن التراجع عن هذا الإجراء.",
+      "deleteButton": "حذف"
+    }
   }
 }

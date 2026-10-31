@@ -7,7 +7,7 @@ import {
 import { ProfileEditPage } from '@/components/profile/ProfileEditPage';
 import { UserRole } from '@/src/consts/roles';
 import { getLocale } from 'next-intl/server';
-import type { Currency } from '@/src/types/common';
+import type { Currency } from '@/src/types/resume';
 
 export default async function EditProfilePage({
   params,

@@ -330,5 +330,152 @@
     "agree": "Я согласен с",
     "agreeLink": "правилами использования и политикой конфиденциальности",
     "agreeRequired": "Необходимо согласие с правилами использования"
+  },
+  "resume": {
+    "list": {
+      "title": "Мои резюме",
+      "createNew": "Создать резюме",
+      "empty": "У вас пока нет резюме",
+      "createFirst": "Создать первое резюме",
+      "edit": "Редактировать",
+      "clone": "Клонировать",
+      "delete": "Удалить",
+      "copy": "Копировать",
+      "confirmDelete": "Вы уверены, что хотите удалить \"{title}\"? Это действие нельзя отменить.",
+      "deleteError": "Ошибка при удалении резюме. Попробуйте снова.",
+      "cloneError": "Ошибка при клонировании резюме. Попробуйте снова."
+    },
+    "title": "Название",
+    "titlePlaceholder": "Менеджер по продажам",
+    "specialization": "Специализация",
+    "specializationPlaceholder": "Веб-разработка",
+    "summary": "О себе",
+    "summaryPlaceholder": "Опытный разработчик с более чем 5 годами опыта в создании современных веб-приложений...",
+    "salary": "Зарплата",
+    "salaryInAllCurrencies": "Зарплата во всех валютах:",
+    "converting": "конвертация",
+    "salaryMin": "Минимальная зарплата",
+    "salaryMax": "Максимальная зарплата",
+    "currency": "Валюта",
+    "location": "Местоположение",
+    "experienceYears": "Опыт работы",
+    "years": "лет",
+    "year": "год",
+    "month": "месяц",
+    "months": "месяцев",
+    "and": "и",
+    "lessThanMonth": "Меньше месяца",
+    "skills": {
+      "title": "Навыки",
+      "searchPlaceholder": "Поиск навыков...",
+      "removeSkill": "Удалить навык",
+      "level": "Уровень навыка"
+    },
+    "skillLevel": {
+      "beginner": "Начинающий",
+      "intermediate": "Средний",
+      "advanced": "Продвинутый",
+      "expert": "Эксперт"
+    },
+    "skillRequirement": {
+      "required": "Обязательно",
+      "optional": "Желательно"
+    },
+    "experience": {
+      "title": "Опыт работы",
+      "add": "Добавить опыт",
+      "blockTitle": "Опыт {number}",
+      "company": "Компания",
+      "companyPlaceholder": "ООО \"Компания\"",
+      "position": "Должность",
+      "positionPlaceholder": "Senior Frontend Developer",
+      "startDate": "Дата начала",
+      "endDate": "Дата окончания",
+      "description": "Описание",
+      "totalExperience": "Общий стаж"
+    },
+    "education": {
+      "title": "Образование",
+      "add": "Добавить образование",
+      "blockTitle": "Образование {number}",
+      "institution": "Учебное заведение",
+      "institutionPlaceholder": "Тбилисский государственный университет",
+      "degree": "Степень",
+      "degreePlaceholder": "Бакалавр",
+      "field": "Специальность",
+      "fieldPlaceholder": "Компьютерные науки",
+      "startDate": "Дата начала",
+      "endDate": "Дата окончания"
+    },
+    "languages": {
+      "title": "Языки",
+      "add": "Добавить язык",
+      "language": "Язык"
+    },
+    "languageLevel": {
+      "basic": "Базовый",
+      "intermediate": "Средний",
+      "advanced": "Продвинутый",
+      "native": "Родной"
+    },
+    "status": {
+      "draft": "Черновик",
+      "active": "Активно",
+      "hidden": "Скрыто",
+      "archived": "В архиве"
+    },
+    "visibility": {
+      "public_search": "Публичный поиск",
+      "private_link": "Приватная ссылка",
+      "hidden_from_companies": "Скрыто от компаний"
+    },
+    "employmentType": {
+      "full_time": "Полная занятость",
+      "part_time": "Частичная занятость",
+      "contract": "Контракт",
+      "freelance": "Фриланс",
+      "internship": "Стажировка"
+    },
+    "schedule": {
+      "full_time": "Полный день",
+      "part_time": "Неполный день",
+      "flexible": "Гибкий график",
+      "remote": "Удаленно",
+      "hybrid": "Гибридный"
+    },
+    "details": "Детали",
+    "metadata": "Метаданные",
+    "created": "Создано",
+    "updated": "Обновлено",
+    "present": "Настоящее время",
+    "edit": "Редактировать",
+    "loading": "Загрузка...",
+    "form": {
+      "title": "Резюме",
+      "basicInfo": "Основная информация",
+      "salaryLocation": "Зарплата и местоположение",
+      "employmentDetails": "Детали занятости",
+      "employmentTypeLabel": "Тип занятости",
+      "scheduleLabel": "График работы",
+      "selectCurrency": "Выберите валюту",
+      "selectEmploymentType": "Выберите тип занятости",
+      "selectSchedule": "Выберите график",
+      "selectLocation": "Выбрать местоположение",
+      "expectedSalary": "Ожидаемая зарплата",
+      "multiSelectHint": "Удерживайте Ctrl (Cmd на Mac) для выбора нескольких вариантов",
+      "save": "Сохранить резюме",
+      "saving": "Сохранение...",
+      "error": "Ошибка при сохранении резюме. Попробуйте снова.",
+      "visibilityTitle": "Отображение резюме",
+      "visibilityDescription": "Выберите, будет ли это резюме видно другим пользователям сайта.",
+      "visibilityVisible": "Виден пользователям сайта",
+      "visibilityVisibleHint": "Рекрутеры смогут просматривать это резюме и находить вас в списке кандидатов.",
+      "visibilityHidden": "Скрыт",
+      "visibilityHiddenHint": "Резюме будет видно только вам. Другие пользователи не смогут его открыть.",
+      "invalidDateRange": "Дата окончания не может быть раньше даты начала.",
+      "deleteTitle": "Удалить резюме",
+      "confirmDeleteResume": "Вы уверены, что хотите удалить резюме «{title}»? Это действие нельзя отменить.",
+      "deleteButton": "Удалить"
+    }
   }
 }

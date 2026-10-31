@@ -330,5 +330,152 @@
     "agree": "Kabul ediyorum",
     "agreeLink": "kullanım koşullarını ve gizlilik politikasını",
     "agreeRequired": "Kullanım koşullarını kabul etmeniz gerekiyor"
+  },
+  "resume": {
+    "list": {
+      "title": "Özgeçmişlerim",
+      "createNew": "Özgeçmiş Oluştur",
+      "empty": "Henüz özgeçmişiniz yok",
+      "createFirst": "İlk Özgeçmişinizi Oluşturun",
+      "edit": "Düzenle",
+      "clone": "Klonla",
+      "delete": "Sil",
+      "copy": "Kopyala",
+      "confirmDelete": "\"{title}\" özgeçmişini silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+      "deleteError": "Özgeçmiş silinirken hata oluştu. Lütfen tekrar deneyin.",
+      "cloneError": "Özgeçmiş klonlanırken hata oluştu. Lütfen tekrar deneyin."
+    },
+    "title": "Başlık",
+    "titlePlaceholder": "Satış Müdürü",
+    "specialization": "Uzmanlık",
+    "specializationPlaceholder": "Web Geliştirme",
+    "summary": "Özet",
+    "summaryPlaceholder": "Modern web uygulamaları geliştirmede 5+ yıl deneyime sahip deneyimli geliştirici...",
+    "salary": "Maaş",
+    "salaryInAllCurrencies": "Tüm para birimlerinde maaş:",
+    "converting": "dönüştürülüyor",
+    "salaryMin": "Minimum Maaş",
+    "salaryMax": "Maksimum Maaş",
+    "currency": "Para Birimi",
+    "location": "Konum",
+    "experienceYears": "Deneyim Yılı",
+    "years": "yıl",
+    "year": "yıl",
+    "month": "ay",
+    "months": "ay",
+    "and": "ve",
+    "lessThanMonth": "Bir aydan az",
+    "skills": {
+      "title": "Yetenekler",
+      "searchPlaceholder": "Yetenek ara...",
+      "removeSkill": "Yetenek kaldır",
+      "level": "Yetenek seviyesi"
+    },
+    "skillLevel": {
+      "beginner": "Başlangıç",
+      "intermediate": "Orta",
+      "advanced": "İleri",
+      "expert": "Uzman"
+    },
+    "skillRequirement": {
+      "required": "Gerekli",
+      "optional": "İsteğe bağlı"
+    },
+    "experience": {
+      "title": "İş Deneyimi",
+      "add": "Deneyim Ekle",
+      "blockTitle": "Deneyim {number}",
+      "company": "Şirket",
+      "companyPlaceholder": "Şirket Ltd.",
+      "position": "Pozisyon",
+      "positionPlaceholder": "Senior Frontend Developer",
+      "startDate": "Başlangıç Tarihi",
+      "endDate": "Bitiş Tarihi",
+      "description": "Açıklama",
+      "totalExperience": "Toplam Deneyim"
+    },
+    "education": {
+      "title": "Eğitim",
+      "add": "Eğitim Ekle",
+      "blockTitle": "Eğitim {number}",
+      "institution": "Kurum",
+      "institutionPlaceholder": "İstanbul Üniversitesi",
+      "degree": "Derece",
+      "degreePlaceholder": "Lisans",
+      "field": "Alan",
+      "fieldPlaceholder": "Bilgisayar Bilimleri",
+      "startDate": "Başlangıç Tarihi",
+      "endDate": "Bitiş Tarihi"
+    },
+    "languages": {
+      "title": "Diller",
+      "add": "Dil Ekle",
+      "language": "Dil"
+    },
+    "languageLevel": {
+      "basic": "Temel",
+      "intermediate": "Orta",
+      "advanced": "İleri",
+      "native": "Ana Dil"
+    },
+    "status": {
+      "draft": "Taslak",
+      "active": "Aktif",
+      "hidden": "Gizli",
+      "archived": "Arşivlendi"
+    },
+    "visibility": {
+      "public_search": "Genel Arama",
+      "private_link": "Özel Bağlantı",
+      "hidden_from_companies": "Şirketlerden Gizli"
+    },
+    "employmentType": {
+      "full_time": "Tam Zamanlı",
+      "part_time": "Yarı Zamanlı",
+      "contract": "Sözleşmeli",
+      "freelance": "Serbest",
+      "internship": "Staj"
+    },
+    "schedule": {
+      "full_time": "Tam Gün",
+      "part_time": "Yarı Gün",
+      "flexible": "Esnek",
+      "remote": "Uzaktan",
+      "hybrid": "Hibrit"
+    },
+    "details": "Detaylar",
+    "metadata": "Meta Veriler",
+    "created": "Oluşturuldu",
+    "updated": "Güncellendi",
+    "present": "Şu an",
+    "edit": "Düzenle",
+    "loading": "Yükleniyor...",
+    "form": {
+      "title": "Özgeçmiş",
+      "basicInfo": "Temel Bilgiler",
+      "salaryLocation": "Maaş ve Konum",
+      "employmentDetails": "İstihdam Detayları",
+      "employmentTypeLabel": "İstihdam Türü",
+      "scheduleLabel": "Çalışma Programı",
+      "selectCurrency": "Para Birimi Seçin",
+      "selectEmploymentType": "İstihdam Türü Seçin",
+      "selectSchedule": "Program Seçin",
+      "selectLocation": "Konum Seç",
+      "expectedSalary": "Beklenen Maaş",
+      "multiSelectHint": "Birden fazla seçim yapmak için Ctrl (Mac'te Cmd) tuşunu basılı tutun",
+      "save": "Özgeçmişi Kaydet",
+      "saving": "Kaydediliyor...",
+      "error": "Özgeçmiş kaydedilirken hata oluştu. Lütfen tekrar deneyin.",
+      "visibilityTitle": "Özgeçmiş görünürlüğü",
+      "visibilityDescription": "Bu özgeçmişin sitedeki diğer kullanıcılara görünür olup olmayacağını seçin.",
+      "visibilityVisible": "Site kullanıcılarına görünür",
+      "visibilityVisibleHint": "İşe alım uzmanları bu özgeçmişi görüntüleyebilir ve sizi aday listesinde bulabilir.",
+      "visibilityHidden": "Gizli",
+      "visibilityHiddenHint": "Özgeçmiş yalnızca size görünür olacaktır. Diğer kullanıcılar bunu açamaz.",
+      "invalidDateRange": "Bitiş tarihi başlangıç tarihinden önce olamaz.",
+      "deleteTitle": "Özgeçmişi Sil",
+      "confirmDeleteResume": "\"{title}\" özgeçmişini silmek istediğinizden emin misiniz?",
+      "deleteButton": "Sil"
+    }
   }
 }

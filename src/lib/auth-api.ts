@@ -1,5 +1,5 @@
 import { apiRequest, API_URL } from './api';
-import type { Currency } from '@/src/types/common';
+import type { Currency } from '@/src/types/resume';
 
 export interface RegisterData {
   email: string;
