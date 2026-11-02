@@ -46,6 +46,12 @@
     "completingAuth": "Giriş tamamlanır...",
     "passwordMinLength": "Şifrə ən azı 8 simvoldan ibarət olmalıdır."
   },
+  "candidates": {
+    "title": "Namizədlər",
+    "empty": "Hələ namizəd yoxdur",
+    "viewResume": "CV-ni görüntülə",
+    "anonymousCandidate": "Namizəd"
+  },
   "profile": {
     "candidateProfile": "Namizəd Profili",
     "employerProfile": "İşəgötürən Profili",

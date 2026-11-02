@@ -50,7 +50,7 @@ export default function EditResumePage() {
 
         if (user.id !== data.userId) {
           if (user.role === UserRole.EMPLOYER) {
-            router.replace('/profile');
+            router.replace('/candidates');
             return;
           }
           router.replace('/profile');

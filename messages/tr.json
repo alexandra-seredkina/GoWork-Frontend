@@ -46,6 +46,12 @@
     "completingAuth": "Giriş tamamlanıyor...",
     "passwordMinLength": "Şifre en az 8 karakter uzunluğunda olmalıdır."
   },
+  "candidates": {
+    "title": "Adaylar",
+    "empty": "Henüz aday yok",
+    "viewResume": "Özgeçmişi görüntüle",
+    "anonymousCandidate": "Aday"
+  },
   "profile": {
     "candidateProfile": "Aday Profili",
     "employerProfile": "İşveren Profili",

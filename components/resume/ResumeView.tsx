@@ -35,6 +35,7 @@ interface ResumeViewProps {
 export function ResumeView({ resume, isOwner = false }: ResumeViewProps) {
   const t = useTranslations('resume');
   const tProfile = useTranslations('profile');
+  const tCandidates = useTranslations('candidates');
   const locale = useLocale();
   const [showConversions, setShowConversions] = useState(false);
 
@@ -96,8 +97,8 @@ export function ResumeView({ resume, isOwner = false }: ResumeViewProps) {
         .filter(Boolean)
         .join(' ') ||
       resume.user.email ||
-      ''
-    : resume.user?.email || '';
+      tCandidates('anonymousCandidate')
+    : resume.user?.email || tCandidates('anonymousCandidate');
 
   const coverUrl = getMediaUrl(resume.user?.candidateProfile?.coverPhoto);
   const profilePhotoUrl = getMediaUrl(resume.user?.candidateProfile?.photo);

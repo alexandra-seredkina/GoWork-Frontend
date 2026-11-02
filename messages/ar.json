@@ -46,6 +46,12 @@
     "completingAuth": "جاري إكمال تسجيل الدخول...",
     "passwordMinLength": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل."
   },
+  "candidates": {
+    "title": "المرشحون",
+    "empty": "لا يوجد مرشحون متاحون بعد",
+    "viewResume": "عرض السيرة الذاتية",
+    "anonymousCandidate": "مرشح"
+  },
   "profile": {
     "candidateProfile": "ملف المرشح",
     "employerProfile": "ملف صاحب العمل",

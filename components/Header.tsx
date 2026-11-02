@@ -70,6 +70,7 @@ export function Header() {
     [locale, pathname, router],
   );
 
+  const isEmployer = user?.role === 'EMPLOYER';
   const navLinkClass =
     'text-sm font-medium text-zinc-600 transition-colors hover:text-black dark:text-zinc-400 dark:hover:text-zinc-50';
   return (
@@ -86,6 +87,15 @@ export function Header() {
         <nav aria-label="Main navigation" className="flex items-center gap-5">
           {isAuthenticated ? (
             <>
+              {isEmployer ? (
+                <>
+                  <Link href="/candidates" className={navLinkClass}>
+                    {t('candidates')}
+                  </Link>
+                </>
+              ) : (
+                null
+              )}
               <Link href="/profile" className={navLinkClass}>
                 {t('profile')}
               </Link>

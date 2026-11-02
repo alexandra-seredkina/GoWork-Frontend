@@ -46,6 +46,12 @@
     "completingAuth": "Completing sign-in...",
     "passwordMinLength": "Password must be at least 8 characters long."
   },
+  "candidates": {
+    "title": "Candidates",
+    "empty": "No candidates available yet",
+    "viewResume": "View resume",
+    "anonymousCandidate": "Candidate"
+  },
   "profile": {
     "candidateProfile": "Candidate Profile",
     "employerProfile": "Employer Profile",

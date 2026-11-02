@@ -24,7 +24,7 @@ export default function NewResumePage() {
       return;
     }
     if (user.role === UserRole.EMPLOYER) {
-      router.replace('/profile');
+      router.replace('/candidates');
     }
   }, [user, authLoading, router]);
 

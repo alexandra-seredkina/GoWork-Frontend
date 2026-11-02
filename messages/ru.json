@@ -46,6 +46,12 @@
     "completingAuth": "Завершение авторизации...",
     "passwordMinLength": "Пароль должен содержать не менее 8 символов."
   },
+  "candidates": {
+    "title": "Кандидаты",
+    "empty": "Пока нет доступных кандидатов",
+    "viewResume": "Посмотреть резюме",
+    "anonymousCandidate": "Кандидат"
+  },
   "profile": {
     "candidateProfile": "Профиль соискателя",
     "employerProfile": "Профиль работодателя",
