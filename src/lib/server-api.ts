@@ -3,6 +3,7 @@ import { cookies } from 'next/headers';
 import type { CandidateProfile } from '@/src/types/candidate';
 import type { EmployerProfile } from '@/src/types/employer';
 import type { Resume } from '@/src/types/resume';
+import type { Vacancy, VacancyFilters } from '@/src/types/vacancy';
 import { normalizePaginated, type PaginatedResponse } from '@/src/types/common';
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
@@ -161,6 +162,66 @@ export const getServerResume = cache(
 
       if (!response.ok) return null;
       return (await response.json()) as Resume;
+    } catch {
+      return null;
+    }
+  },
+);
+
+export async function getServerPublicVacancies(
+  locale: string = 'en',
+  filters?: VacancyFilters,
+): Promise<PaginatedResponse<Vacancy>> {
+  const token = await getServerToken();
+
+  try {
+    const params = new URLSearchParams({ locale });
+    if (filters?.page) params.set('page', String(filters.page));
+    if (filters?.limit) params.set('limit', String(filters.limit));
+    if (filters?.search) params.set('search', filters.search);
+    if (filters?.countryCode) params.set('countryCode', filters.countryCode);
+    if (filters?.cityCode) params.set('cityCode', filters.cityCode);
+    if (filters?.skillIds?.length) {
+      params.set('skillIds', filters.skillIds.join(','));
+    }
+    if (filters?.salaryFrom !== undefined) params.set('salaryFrom', String(filters.salaryFrom));
+    if (filters?.salaryTo !== undefined) params.set('salaryTo', String(filters.salaryTo));
+    if (filters?.currency) params.set('currency', filters.currency);
+    if (filters?.employmentType) params.set('employmentType', filters.employmentType);
+    if (filters?.workSchedule) params.set('workSchedule', filters.workSchedule);
+    if (filters?.workExperience) params.set('workExperience', filters.workExperience);
+
+    const response = await fetch(`${API_URL}/vacancies/public?${params.toString()}`, {
+      headers: buildAuthHeaders(token),
+      cache: 'no-store',
+    });
+
+    if (!response.ok) {
+      return normalizePaginated<Vacancy>(null);
+    }
+
+    const data = (await response.json()) as PaginatedResponse<Vacancy> | Vacancy[];
+    return normalizePaginated<Vacancy>(data);
+  } catch {
+    return normalizePaginated<Vacancy>(null);
+  }
+}
+
+export const getServerVacancy = cache(
+  async (id: string, locale: string = 'en'): Promise<Vacancy | null> => {
+    const token = await getServerToken();
+
+    try {
+      const response = await fetch(
+        `${API_URL}/vacancies/${encodeURIComponent(id)}?locale=${encodeURIComponent(locale)}`,
+        {
+          headers: buildAuthHeaders(token),
+          cache: 'no-store',
+        },
+      );
+
+      if (!response.ok) return null;
+      return (await response.json()) as Vacancy;
     } catch {
       return null;
     }

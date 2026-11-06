@@ -29,7 +29,7 @@ export default function RegisterPage() {
 
   useEffect(() => {
     if (isAuthenticated && user) {
-      router.replace(user.role === 'EMPLOYER' ? '/candidates' : '/profile');
+      router.replace(user.role === 'EMPLOYER' ? '/candidates' : '/vacancies');
     }
   }, [isAuthenticated, user, router]);
 

@@ -25,7 +25,7 @@ export default async function CandidatesPage({
   }
 
   if (user.role !== UserRole.EMPLOYER && user.role !== UserRole.ADMIN) {
-    redirect({ href: '/profile', locale });
+    redirect({ href: '/vacancies', locale });
     return null;
   }
 

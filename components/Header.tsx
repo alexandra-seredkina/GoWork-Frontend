@@ -85,6 +85,9 @@ export function Header() {
         </Link>
 
         <nav aria-label="Main navigation" className="flex items-center gap-5">
+          <Link href="/vacancies" className={navLinkClass}>
+            {t('vacancies')}
+          </Link>
           {isAuthenticated ? (
             <>
               {isEmployer ? (

@@ -26,7 +26,7 @@ function AuthCallbackContent() {
       if (!active) return;
 
       if (hydratedUser) {
-        const target = hydratedUser.role === 'EMPLOYER' ? '/candidates' : '/profile';
+        const target = hydratedUser.role === 'EMPLOYER' ? '/candidates' : '/vacancies';
         router.replace(target);
         router.refresh();
       } else {
