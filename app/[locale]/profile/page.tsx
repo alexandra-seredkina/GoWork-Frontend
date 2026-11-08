@@ -2,9 +2,12 @@ import { redirect } from '@/i18n/routing';
 import {
   getServerUser,
   getServerCandidateProfile,
+  getServerEmployerProfile,
   getServerResumes,
+  getServerVacancies,
 } from '@/src/lib/server-api';
 import { CandidateProfileView } from '@/components/profile/CandidateProfileView';
+import { EmployerProfileView } from '@/components/profile/EmployerProfileView';
 import { AdminProfileView } from '@/components/profile/AdminProfileView';
 import { UserRole } from '@/src/consts/roles';
 import { getLocale } from 'next-intl/server';
@@ -35,8 +38,11 @@ export default async function ProfilePage({
   }
 
   if (role === UserRole.EMPLOYER) {
-    redirect({ href: '/profile/edit', locale });
-    return null;
+    const [profile, vacancies] = await Promise.all([
+      getServerEmployerProfile(locale),
+      getServerVacancies(locale),
+    ]);
+    return <EmployerProfileView profile={profile} user={user} vacancies={vacancies} />;
   }
 
   if (role === UserRole.ADMIN) {

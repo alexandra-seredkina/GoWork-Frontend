@@ -207,6 +207,26 @@ export async function getServerPublicVacancies(
   }
 }
 
+export async function getServerVacancies(locale: string = 'en'): Promise<Vacancy[]> {
+  const token = await getServerToken();
+  if (!token) return [];
+
+  try {
+    const response = await fetch(
+      `${API_URL}/vacancies?locale=${encodeURIComponent(locale)}`,
+      {
+        headers: buildAuthHeaders(token),
+        cache: 'no-store',
+      },
+    );
+
+    if (!response.ok) return [];
+    return (await response.json()) as Vacancy[];
+  } catch {
+    return [];
+  }
+}
+
 export const getServerVacancy = cache(
   async (id: string, locale: string = 'en'): Promise<Vacancy | null> => {
     const token = await getServerToken();

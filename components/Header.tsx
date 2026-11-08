@@ -95,6 +95,15 @@ export function Header() {
                   <Link href="/candidates" className={navLinkClass}>
                     {t('candidates')}
                   </Link>
+                  <Link href="/my-vacancies" className={navLinkClass}>
+                    {t('myVacancies')}
+                  </Link>
+                  <Link
+                    href="/vacancies/create"
+                    className="rounded-md bg-black px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
+                  >
+                    {t('postJob')}
+                  </Link>
                 </>
               ) : (
                 null

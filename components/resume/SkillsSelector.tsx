@@ -7,11 +7,13 @@ import { X } from 'lucide-react';
 import { skillsApi } from '@/src/lib/skills-api';
 import { useDebounce } from '@/lib/useDebounce';
 import { SkillLevel, type Skill, type ResumeSkillDto } from '@/src/types/resume';
+import { VacancySkillRequirement, type VacancySkillDto } from '@/src/types/vacancy';
 
 interface SkillsSelectorProps {
-  value: ResumeSkillDto[];
-  onChange: (skills: ResumeSkillDto[]) => void;
+  value: (ResumeSkillDto | VacancySkillDto)[];
+  onChange: (skills: (ResumeSkillDto | VacancySkillDto)[]) => void;
   initialSkills?: Skill[];
+  showRequirement?: boolean;
 }
 
 const SKILL_LEVELS: SkillLevel[] = [
@@ -28,6 +30,7 @@ export function SkillsSelector({
   value,
   onChange,
   initialSkills,
+  showRequirement = false,
 }: SkillsSelectorProps) {
   const t = useTranslations('resume');
   const locale = useLocale();
@@ -70,7 +73,18 @@ export function SkillsSelector({
       return next;
     });
 
-    onChange([...value, { skillId: skill.id, level: DEFAULT_SKILL_LEVEL }]);
+    if (showRequirement) {
+      onChange([
+        ...value,
+        {
+          skillId: skill.id,
+          level: DEFAULT_SKILL_LEVEL,
+          requirement: VacancySkillRequirement.REQUIRED,
+        } as VacancySkillDto,
+      ]);
+    } else {
+      onChange([...value, { skillId: skill.id, level: DEFAULT_SKILL_LEVEL }]);
+    }
     setSearchQuery('');
     setIsFocused(false);
   };
@@ -81,6 +95,14 @@ export function SkillsSelector({
 
   const updateSkillLevel = (skillId: string, level: SkillLevel) => {
     onChange(value.map((item) => (item.skillId === skillId ? { ...item, level } : item)));
+  };
+
+  const updateSkillRequirement = (skillId: string, requirement: VacancySkillRequirement) => {
+    onChange(
+      value.map((item) =>
+        item.skillId === skillId ? ({ ...item, requirement } as VacancySkillDto) : item,
+      ),
+    );
   };
 
   const selectedSkills = useMemo(
@@ -156,6 +178,25 @@ export function SkillsSelector({
                     </option>
                   ))}
                 </select>
+                {showRequirement && 'requirement' in item && (
+                  <select
+                    value={item.requirement}
+                    onChange={(e) =>
+                      updateSkillRequirement(
+                        item.skillId,
+                        e.target.value as VacancySkillRequirement,
+                      )
+                    }
+                    className="rounded-md border border-zinc-300 bg-white px-2 py-1 text-xs text-black focus:border-black focus:outline-none dark:border-zinc-600 dark:bg-zinc-800 dark:text-zinc-50 dark:focus:border-zinc-50"
+                  >
+                    <option value={VacancySkillRequirement.REQUIRED}>
+                      {t('skillRequirement.required')}
+                    </option>
+                    <option value={VacancySkillRequirement.OPTIONAL}>
+                      {t('skillRequirement.optional')}
+                    </option>
+                  </select>
+                )}
                 <button
                   type="button"
                   onClick={() => removeSkill(item.skillId)}

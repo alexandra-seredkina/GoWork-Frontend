@@ -13,6 +13,7 @@ import {
   Users,
   Award,
   Calendar,
+  Pencil,
 } from 'lucide-react';
 import type { Vacancy } from '@/src/types/vacancy';
 
@@ -78,12 +79,23 @@ export function VacancyView({
       <div className="container mx-auto px-4 py-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <Link
-            href="/vacancies"
+            href={isOwner ? '/my-vacancies' : '/vacancies'}
             className="text-sm text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
           >
-            ← {t('backToList')}
+            ← {isOwner ? t('backToMyVacancies') : t('backToList')}
           </Link>
 
+          {isOwner && (
+            <div className="flex flex-wrap items-center gap-2">
+              <Link
+                href={`/vacancies/${vacancy.id}/edit`}
+                className="inline-flex items-center gap-1.5 rounded-md border border-zinc-300 bg-white px-3 py-1.5 text-sm font-medium text-black hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50 dark:hover:bg-zinc-700"
+              >
+                <Pencil className="h-4 w-4" />
+                {t('editVacancy')}
+              </Link>
+            </div>
+          )}
         </div>
 
         <div className="grid gap-6 lg:grid-cols-3">
