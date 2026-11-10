@@ -631,6 +631,13 @@
       "resetFilters": "Sıfırla",
       "showingResults": "{total} ilandan {count} tanesi gösteriliyor",
       "toggleFilters": "Filtreler"
+    },
+    "applicationsPage": {
+      "appliedTo": "Başvurulan ilan",
+      "viewVacancy": "İlanı görüntüle",
+      "noApplicationsCandidate": "Henüz herhangi bir ilana başvurmadınız.",
+      "noApplicationsEmployer": "Bu ilan için henüz başvuru yok.",
+      "resumeLabel": "Özgeçmiş"
     }
   }
 }

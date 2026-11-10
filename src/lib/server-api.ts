@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 import type { CandidateProfile } from '@/src/types/candidate';
 import type { EmployerProfile } from '@/src/types/employer';
 import type { Resume } from '@/src/types/resume';
-import type { Vacancy, VacancyFilters } from '@/src/types/vacancy';
+import type { Vacancy, VacancyApplication, VacancyFilters } from '@/src/types/vacancy';
 import { normalizePaginated, type PaginatedResponse } from '@/src/types/common';
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
@@ -247,3 +247,20 @@ export const getServerVacancy = cache(
     }
   },
 );
+
+export async function getServerMyApplications(): Promise<VacancyApplication[]> {
+  const token = await getServerToken();
+  if (!token) return [];
+
+  try {
+    const response = await fetch(`${API_URL}/vacancies/applications/my`, {
+      headers: buildAuthHeaders(token),
+      cache: 'no-store',
+    });
+
+    if (!response.ok) return [];
+    return (await response.json()) as VacancyApplication[];
+  } catch {
+    return [];
+  }
+}

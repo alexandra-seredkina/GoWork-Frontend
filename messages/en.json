@@ -193,6 +193,13 @@
       "resetFilters": "Reset",
       "showingResults": "Showing {count} of {total} vacancies",
       "toggleFilters": "Filters"
+    },
+    "applicationsPage": {
+      "appliedTo": "Applied to",
+      "viewVacancy": "View vacancy",
+      "noApplicationsCandidate": "You have not applied to any vacancies yet.",
+      "noApplicationsEmployer": "No candidates have applied to this vacancy yet.",
+      "resumeLabel": "Resume"
     }
   },
   "candidates": {

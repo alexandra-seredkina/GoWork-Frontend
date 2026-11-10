@@ -631,6 +631,13 @@
       "resetFilters": "Сбросить",
       "showingResults": "Показано {count} из {total} вакансий",
       "toggleFilters": "Фильтры"
+    },
+    "applicationsPage": {
+      "appliedTo": "Отклик на вакансию",
+      "viewVacancy": "Открыть вакансию",
+      "noApplicationsCandidate": "Вы ещё не откликались на вакансии.",
+      "noApplicationsEmployer": "На эту вакансию пока нет откликов.",
+      "resumeLabel": "Резюме"
     }
   }
 }

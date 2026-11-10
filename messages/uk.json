@@ -631,6 +631,13 @@
       "resetFilters": "Скинути",
       "showingResults": "Показано {count} з {total} вакансій",
       "toggleFilters": "Фільтри"
+    },
+    "applicationsPage": {
+      "appliedTo": "Відгук на вакансію",
+      "viewVacancy": "Переглянути вакансію",
+      "noApplicationsCandidate": "Ви ще не відгукувалися на вакансії.",
+      "noApplicationsEmployer": "На цю вакансію поки немає відгуків.",
+      "resumeLabel": "Резюме"
     }
   }
 }

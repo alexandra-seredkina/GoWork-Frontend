@@ -106,7 +106,9 @@ export function Header() {
                   </Link>
                 </>
               ) : (
-                null
+                <Link href="/applications" className={navLinkClass}>
+                  {t('applications')}
+                </Link>
               )}
               <Link href="/profile" className={navLinkClass}>
                 {t('profile')}

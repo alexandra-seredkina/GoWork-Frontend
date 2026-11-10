@@ -355,6 +355,12 @@ export function CandidateProfileView({
                   {t('editProfile')}
                 </Link>
                 <Link
+                  href="/applications"
+                  className="block w-full rounded-md border border-zinc-300 bg-white px-4 py-2 text-center text-sm font-medium text-black transition-colors hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-50 dark:hover:bg-zinc-700"
+                >
+                  {tCommon('applications')}
+                </Link>
+                <Link
                   href="/resumes/new"
                   className="flex w-full items-center justify-center gap-2 rounded-md bg-black px-4 py-2 text-center text-sm font-medium text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
                 >

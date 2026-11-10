@@ -16,6 +16,7 @@ import {
   Pencil,
 } from 'lucide-react';
 import type { Vacancy } from '@/src/types/vacancy';
+import { ApplicationForm } from './ApplicationForm';
 
 interface VacancyViewProps {
   vacancy: Vacancy;
@@ -211,6 +212,11 @@ export function VacancyView({
               </div>
             )}
 
+            {canApply && !isOwner && (
+              <div className="rounded-lg bg-white p-6 shadow-sm dark:bg-zinc-900">
+                <ApplicationForm vacancyId={vacancy.id} />
+              </div>
+            )}
           </div>
 
           <div className="space-y-6">

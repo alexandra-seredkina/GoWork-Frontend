@@ -631,6 +631,13 @@
       "resetFilters": "Sıfırla",
       "showingResults": "{total} vakansiyadan {count} göstərilir",
       "toggleFilters": "Filtrlər"
+    },
+    "applicationsPage": {
+      "appliedTo": "Müraciət edilən vakansiya",
+      "viewVacancy": "Vakansiyaya bax",
+      "noApplicationsCandidate": "Hələ heç bir vakansiyaya müraciət etməmisiniz.",
+      "noApplicationsEmployer": "Bu vakansiya üçün hələ müraciət yoxdur.",
+      "resumeLabel": "CV"
     }
   }
 }

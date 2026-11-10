@@ -631,6 +631,13 @@
       "resetFilters": "إعادة تعيين",
       "showingResults": "عرض {count} من {total} وظيفة",
       "toggleFilters": "الفلاتر"
+    },
+    "applicationsPage": {
+      "appliedTo": "التقديم على",
+      "viewVacancy": "عرض الوظيفة",
+      "noApplicationsCandidate": "لم تتقدم لأي وظيفة بعد.",
+      "noApplicationsEmployer": "لا توجد طلبات لهذه الوظيفة بعد.",
+      "resumeLabel": "السيرة الذاتية"
     }
   }
 }
