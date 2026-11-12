@@ -264,3 +264,23 @@ export async function getServerMyApplications(): Promise<VacancyApplication[]> {
     return [];
   }
 }
+
+export async function getServerVacancyApplications(vacancyId: string): Promise<VacancyApplication[]> {
+  const token = await getServerToken();
+  if (!token) return [];
+
+  try {
+    const response = await fetch(
+      `${API_URL}/vacancies/${encodeURIComponent(vacancyId)}/applications`,
+      {
+        headers: buildAuthHeaders(token),
+        cache: 'no-store',
+      },
+    );
+
+    if (!response.ok) return [];
+    return (await response.json()) as VacancyApplication[];
+  } catch {
+    return [];
+  }
+}

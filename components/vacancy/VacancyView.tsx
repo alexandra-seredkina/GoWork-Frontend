@@ -95,6 +95,13 @@ export function VacancyView({
                 <Pencil className="h-4 w-4" />
                 {t('editVacancy')}
               </Link>
+              <Link
+                href={`/vacancies/${vacancy.id}/applications`}
+                className="inline-flex items-center gap-1.5 rounded-md bg-black px-3 py-1.5 text-sm font-medium text-white hover:bg-zinc-800 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
+              >
+                <Users className="h-4 w-4" />
+                {t('viewApplications')}
+              </Link>
             </div>
           )}
         </div>
