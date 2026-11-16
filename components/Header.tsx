@@ -11,6 +11,7 @@ import {
   type AppLocale,
 } from '@/i18n/routing';
 import { useAuth } from '@/src/hooks/useAuth';
+import { profilesApi } from '@/src/lib/profiles-api';
 import { Sun, Moon } from 'lucide-react';
 import Image from 'next/image';
 
@@ -65,9 +66,15 @@ export function Header() {
 
       document.cookie = `NEXT_LOCALE=${newLocale}; path=/; max-age=${60 * 60 * 24 * 365}; SameSite=Lax`;
 
+      if (isAuthenticated) {
+        profilesApi.updateSettings({ language: newLocale }).catch(() => {
+          // Best-effort preference sync
+        });
+      }
+
       router.replace(`${pathname}${search}`, { locale: newLocale });
     },
-    [locale, pathname, router],
+    [locale, isAuthenticated, pathname, router],
   );
 
   const isEmployer = user?.role === 'EMPLOYER';
