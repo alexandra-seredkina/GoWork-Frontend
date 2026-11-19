@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { cookies } from 'next/headers';
+import { jwtVerify } from 'jose';
 import type { CandidateProfile } from '@/src/types/candidate';
 import type { EmployerProfile } from '@/src/types/employer';
 import type { Resume } from '@/src/types/resume';
@@ -17,6 +18,14 @@ export interface ServerUser {
   language?: string;
 }
 
+function getJwtSecret(): Uint8Array | null {
+  const secret = process.env.JWT_SECRET;
+  if (!secret || secret.trim().length === 0) {
+    return null;
+  }
+  return new TextEncoder().encode(secret);
+}
+
 export async function getServerToken(): Promise<string | null> {
   const cookieStore = await cookies();
   const token = cookieStore.get('token')?.value;
@@ -26,6 +35,25 @@ export async function getServerToken(): Promise<string | null> {
     return decodeURIComponent(token).trim();
   } catch {
     return token.trim();
+  }
+}
+
+async function verifyToken(token: string): Promise<{ sub: string; email: string; role: string } | null> {
+  const secret = getJwtSecret();
+  if (!secret) return null;
+
+  try {
+    const { payload } = await jwtVerify(token, secret);
+    if (typeof payload.sub === 'string' && typeof payload.role === 'string') {
+      return {
+        sub: payload.sub,
+        email: typeof payload.email === 'string' ? payload.email : '',
+        role: payload.role,
+      };
+    }
+    return null;
+  } catch {
+    return null;
   }
 }
 
@@ -43,6 +71,9 @@ function buildAuthHeaders(token: string | null): HeadersInit {
 export const getServerUser = cache(async (): Promise<ServerUser | null> => {
   const token = await getServerToken();
   if (!token) return null;
+
+  const payload = await verifyToken(token);
+  if (!payload) return null;
 
   try {
     const response = await fetch(`${API_URL}/auth/me`, {
