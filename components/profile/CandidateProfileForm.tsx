@@ -14,25 +14,12 @@ import type {
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { MapPin, Upload, X, Image as ImageIcon } from 'lucide-react';
 import Image from 'next/image';
+import {
+  resolveMediaUrl,
+  toRelativeMediaPath,
+  isValidHttpUrl,
+} from '@/src/lib/url-safety';
 import { useToast } from '@/src/providers/ToastProvider';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function isValidUrl(value: string): boolean {
-  try {
-    new URL(value);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-function previewUrl(path: string): string | null {
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
 
 interface CandidateProfileFormProps {
   initialProfile: CandidateProfile | null;
@@ -127,14 +114,14 @@ export function CandidateProfileForm({ initialProfile }: CandidateProfileFormPro
       }
     }
 
-    if (formData.photo.trim() && !formData.photo.startsWith('/uploads/') && !isValidUrl(formData.photo)) {
+    if (formData.photo.trim() && !formData.photo.startsWith('/uploads/') && !isValidHttpUrl(formData.photo)) {
       newErrors.photo = t('invalidUrl');
     }
 
     if (
       formData.coverPhoto.trim() &&
       !formData.coverPhoto.startsWith('/uploads/') &&
-      !isValidUrl(formData.coverPhoto)
+      !isValidHttpUrl(formData.coverPhoto)
     ) {
       newErrors.coverPhoto = t('invalidUrl');
     }
@@ -152,8 +139,8 @@ export function CandidateProfileForm({ initialProfile }: CandidateProfileFormPro
       lastName: formData.lastName.trim(),
       middleName: formData.middleName.trim() || null,
       birthDate: formData.birthDate.trim() || null,
-      photo: formData.photo.trim() || null,
-      coverPhoto: formData.coverPhoto.trim() || null,
+      photo: toRelativeMediaPath(formData.photo),
+      coverPhoto: toRelativeMediaPath(formData.coverPhoto),
       country: resolvedLocation.country?.code ?? null,
       city: resolvedLocation.city?.code ?? null,
     };
@@ -184,7 +171,7 @@ export function CandidateProfileForm({ initialProfile }: CandidateProfileFormPro
 
     try {
       const result = await profilesApi.uploadPhoto(file);
-      setFormData((prev) => ({ ...prev, photo: result.url || '' }));
+      setFormData((prev) => ({ ...prev, photo: toRelativeMediaPath(result.url) || '' }));
     } catch (error) {
       const msg = error instanceof Error ? error.message : t('uploadError');
       setErrors((prev) => ({ ...prev, photo: msg }));
@@ -215,7 +202,7 @@ export function CandidateProfileForm({ initialProfile }: CandidateProfileFormPro
 
     try {
       const result = await profilesApi.uploadCoverPhoto(file);
-      setFormData((prev) => ({ ...prev, coverPhoto: result.url || '' }));
+      setFormData((prev) => ({ ...prev, coverPhoto: toRelativeMediaPath(result.url) || '' }));
     } catch (error) {
       const msg = error instanceof Error ? error.message : t('uploadError');
       setErrors((prev) => ({ ...prev, coverPhoto: msg }));
@@ -231,8 +218,8 @@ export function CandidateProfileForm({ initialProfile }: CandidateProfileFormPro
   const submitError = createMutation.error || updateMutation.error;
   const isSuccess = createMutation.isSuccess || updateMutation.isSuccess;
 
-  const photoPreviewUrl = previewUrl(formData.photo);
-  const coverPreviewUrl = previewUrl(formData.coverPhoto);
+  const photoPreviewUrl = resolveMediaUrl(formData.photo);
+  const coverPreviewUrl = resolveMediaUrl(formData.coverPhoto);
 
   return (
     <div className="rounded-lg bg-white p-6 shadow-sm dark:bg-zinc-900 sm:p-8">

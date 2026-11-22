@@ -22,17 +22,8 @@ import { useQuery } from '@tanstack/react-query';
 import { locationsApi } from '@/src/lib/locations-api';
 import { useDeleteVacancy } from '@/src/hooks/useDeleteVacancy';
 import { DeleteVacancyModal } from '@/components/vacancy/DeleteVacancyModal';
+import { resolveMediaUrl, safeExternalUrl } from '@/src/lib/url-safety';
 import { useToast } from '@/src/providers/ToastProvider';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function getMediaUrl(path?: string | null): string | null {
-  if (!path) return null;
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
 
 interface EmployerProfileViewProps {
   profile: EmployerProfile | null;
@@ -81,9 +72,9 @@ export function EmployerProfileView({
   }, [countriesWithCities, profile]);
 
   const companyName = profile?.companyName || t('noCompanyName');
-  const safeWebsite = profile?.website?.trim() || null;
-  const coverUrl = getMediaUrl(profile?.coverPhoto);
-  const logoUrl = getMediaUrl(profile?.logo);
+  const safeWebsite = safeExternalUrl(profile?.website);
+  const coverUrl = resolveMediaUrl(profile?.coverPhoto);
+  const logoUrl = resolveMediaUrl(profile?.logo);
 
   const formatDate = (dateString?: string | null) => {
     if (!dateString) return t('notSpecified');

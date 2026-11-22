@@ -16,16 +16,7 @@ import {
 import Image from 'next/image';
 import type { Resume } from '@/src/types/resume';
 import { formatDuration, formatTotalExperience } from '@/lib/experience-utils';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function getMediaUrl(path?: string | null): string | null {
-  if (!path) return null;
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
+import { resolveMediaUrl } from '@/src/lib/url-safety';
 
 interface ResumeViewProps {
   resume: Resume;
@@ -100,8 +91,8 @@ export function ResumeView({ resume, isOwner = false }: ResumeViewProps) {
       tCandidates('anonymousCandidate')
     : resume.user?.email || tCandidates('anonymousCandidate');
 
-  const coverUrl = getMediaUrl(resume.user?.candidateProfile?.coverPhoto);
-  const profilePhotoUrl = getMediaUrl(resume.user?.candidateProfile?.photo);
+  const coverUrl = resolveMediaUrl(resume.user?.candidateProfile?.coverPhoto);
+  const profilePhotoUrl = resolveMediaUrl(resume.user?.candidateProfile?.photo);
   const birthDate = resume.user?.candidateProfile?.birthDate;
   const age = calculateAge(birthDate);
 

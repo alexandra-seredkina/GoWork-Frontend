@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import type { Vacancy } from '@/src/types/vacancy';
 import { ApplicationForm } from './ApplicationForm';
+import { safeExternalUrl } from '@/src/lib/url-safety';
 
 interface VacancyViewProps {
   vacancy: Vacancy;
@@ -71,7 +72,7 @@ export function VacancyView({
     vacancy.employer?.companyName ||
     '';
 
-  const safeWebsite = vacancy.employer?.website?.trim() || null;
+  const safeWebsite = safeExternalUrl(vacancy.employer?.website);
   const locationText = formatLocation();
   const salaryText = formatSalary();
 

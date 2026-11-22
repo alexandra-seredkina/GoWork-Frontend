@@ -14,25 +14,12 @@ import type {
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { MapPin, Upload, X, Image as ImageIcon } from 'lucide-react';
 import Image from 'next/image';
+import {
+  resolveMediaUrl,
+  toRelativeMediaPath,
+  isValidHttpUrl,
+} from '@/src/lib/url-safety';
 import { useToast } from '@/src/providers/ToastProvider';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function isValidUrl(value: string): boolean {
-  try {
-    new URL(value);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-function previewUrl(path: string): string | null {
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
 
 interface EmployerProfileFormProps {
   initialProfile: EmployerProfile | null;
@@ -114,18 +101,18 @@ export function EmployerProfileForm({ initialProfile }: EmployerProfileFormProps
       newErrors.companyName = t('required');
     }
 
-    if (formData.website.trim() && !isValidUrl(formData.website)) {
+    if (formData.website.trim() && !isValidHttpUrl(formData.website)) {
       newErrors.website = t('invalidUrl');
     }
 
-    if (formData.logo.trim() && !formData.logo.startsWith('/uploads/') && !isValidUrl(formData.logo)) {
+    if (formData.logo.trim() && !formData.logo.startsWith('/uploads/') && !isValidHttpUrl(formData.logo)) {
       newErrors.logo = t('invalidUrl');
     }
 
     if (
       formData.coverPhoto.trim() &&
       !formData.coverPhoto.startsWith('/uploads/') &&
-      !isValidUrl(formData.coverPhoto)
+      !isValidHttpUrl(formData.coverPhoto)
     ) {
       newErrors.coverPhoto = t('invalidUrl');
     }
@@ -142,8 +129,8 @@ export function EmployerProfileForm({ initialProfile }: EmployerProfileFormProps
       companyName: formData.companyName.trim(),
       description: formData.description.trim() || null,
       website: formData.website.trim() || null,
-      logo: formData.logo.trim() || null,
-      coverPhoto: formData.coverPhoto.trim() || null,
+      logo: toRelativeMediaPath(formData.logo),
+      coverPhoto: toRelativeMediaPath(formData.coverPhoto),
       country: resolvedLocation.country?.code ?? null,
       city: resolvedLocation.city?.code ?? null,
     };
@@ -174,7 +161,7 @@ export function EmployerProfileForm({ initialProfile }: EmployerProfileFormProps
 
     try {
       const result = await profilesApi.uploadPhoto(file);
-      setFormData((prev) => ({ ...prev, logo: result.url || '' }));
+      setFormData((prev) => ({ ...prev, logo: toRelativeMediaPath(result.url) || '' }));
     } catch (error) {
       const msg = error instanceof Error ? error.message : t('uploadError');
       setErrors((prev) => ({ ...prev, logo: msg }));
@@ -205,7 +192,7 @@ export function EmployerProfileForm({ initialProfile }: EmployerProfileFormProps
 
     try {
       const result = await profilesApi.uploadCoverPhoto(file);
-      setFormData((prev) => ({ ...prev, coverPhoto: result.url || '' }));
+      setFormData((prev) => ({ ...prev, coverPhoto: toRelativeMediaPath(result.url) || '' }));
     } catch (error) {
       const msg = error instanceof Error ? error.message : t('uploadError');
       setErrors((prev) => ({ ...prev, coverPhoto: msg }));
@@ -221,8 +208,8 @@ export function EmployerProfileForm({ initialProfile }: EmployerProfileFormProps
   const submitError = createMutation.error || updateMutation.error;
   const isSuccess = createMutation.isSuccess || updateMutation.isSuccess;
 
-  const logoPreviewUrl = previewUrl(formData.logo);
-  const coverPreviewUrl = previewUrl(formData.coverPhoto);
+  const logoPreviewUrl = resolveMediaUrl(formData.logo);
+  const coverPreviewUrl = resolveMediaUrl(formData.coverPhoto);
 
   return (
     <div className="rounded-lg bg-white p-6 shadow-sm dark:bg-zinc-900 sm:p-8">

@@ -6,16 +6,7 @@ import { vacanciesApi } from '@/src/lib/vacancies-api';
 import type { VacancyApplication, ApplicationStatus } from '@/src/types/vacancy';
 import { useToast } from '@/src/providers/ToastProvider';
 import { Link } from '@/i18n/routing';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function getMediaUrl(path?: string | null): string | null {
-  if (!path) return null;
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
+import { resolveMediaUrl } from '@/src/lib/url-safety';
 
 interface ApplicationsListProps {
   applications: VacancyApplication[];
@@ -80,7 +71,7 @@ export function ApplicationsList({
           [candidateProfile?.firstName, candidateProfile?.lastName].filter(Boolean).join(' ') ||
           application.resume?.user?.email ||
           tCandidates('anonymousCandidate');
-        const avatarUrl = getMediaUrl(candidateProfile?.photo);
+        const avatarUrl = resolveMediaUrl(candidateProfile?.photo);
         const companyName =
           application.vacancy?.employer?.translations?.find((tr) => tr.locale === locale)
             ?.companyName ||

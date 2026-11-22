@@ -22,19 +22,10 @@ import type { CandidateProfile } from '@/src/types/candidate';
 import type { Resume } from '@/src/types/resume';
 import { resumesApi } from '@/src/lib/resumes-api';
 import { locationsApi } from '@/src/lib/locations-api';
+import { resolveMediaUrl } from '@/src/lib/url-safety';
 import { useToast } from '@/src/providers/ToastProvider';
 import { ConfirmModal } from '@/components/ConfirmModal';
 import Image from 'next/image';
-
-const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
-
-function getMediaUrl(path?: string | null): string | null {
-  if (!path) return null;
-  const trimmed = path.trim();
-  if (!trimmed) return null;
-  if (trimmed.startsWith('/uploads/')) return `${API_URL}${trimmed}`;
-  return trimmed;
-}
 
 interface CandidateProfileViewProps {
   profile: CandidateProfile | null;
@@ -114,8 +105,8 @@ export function CandidateProfileView({
     },
   });
 
-  const coverUrl = getMediaUrl(profile?.coverPhoto);
-  const photoUrl = getMediaUrl(profile?.photo);
+  const coverUrl = resolveMediaUrl(profile?.coverPhoto);
+  const photoUrl = resolveMediaUrl(profile?.photo);
 
   return (
     <div className="min-h-screen bg-zinc-50 dark:bg-black">

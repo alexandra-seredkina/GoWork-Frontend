@@ -6,6 +6,7 @@ import type { EmployerProfile } from '@/src/types/employer';
 import type { Resume } from '@/src/types/resume';
 import type { Vacancy, VacancyApplication, VacancyFilters } from '@/src/types/vacancy';
 import { normalizePaginated, type PaginatedResponse } from '@/src/types/common';
+import { isValidUuid } from '@/src/lib/url-safety';
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001').replace(/\/+$/, '');
 
@@ -179,6 +180,7 @@ export async function getServerPublicResumes(
 
 export const getServerResume = cache(
   async (id: string, locale: string = 'en'): Promise<Resume | null> => {
+    if (!isValidUuid(id)) return null;
     const token = await getServerToken();
     if (!token) return null;
 
@@ -260,6 +262,7 @@ export async function getServerVacancies(locale: string = 'en'): Promise<Vacancy
 
 export const getServerVacancy = cache(
   async (id: string, locale: string = 'en'): Promise<Vacancy | null> => {
+    if (!isValidUuid(id)) return null;
     const token = await getServerToken();
 
     try {
@@ -297,6 +300,7 @@ export async function getServerMyApplications(): Promise<VacancyApplication[]> {
 }
 
 export async function getServerVacancyApplications(vacancyId: string): Promise<VacancyApplication[]> {
+  if (!isValidUuid(vacancyId)) return [];
   const token = await getServerToken();
   if (!token) return [];
 
