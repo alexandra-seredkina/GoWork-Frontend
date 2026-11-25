@@ -11,6 +11,8 @@
     "myVacancies": "Мои вакансии",
     "postJob": "Создать вакансию",
     "applications": "Отклики",
+    "menu": "Открыть меню",
+    "closeMenu": "Закрыть меню",
     "languageSelector": "Выбрать язык",
     "toggleTheme": "Переключить тему",
     "errorGeneric": "Что-то пошло не так. Попробуйте снова.",

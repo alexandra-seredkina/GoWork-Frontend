@@ -11,6 +11,8 @@
     "myVacancies": "My Vacancies",
     "postJob": "Post Job",
     "applications": "Applications",
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
     "languageSelector": "Select language",
     "toggleTheme": "Toggle theme",
     "errorGeneric": "Something went wrong. Please try again.",

@@ -11,6 +11,8 @@
     "myVacancies": "İlanlarım",
     "postJob": "İlan Ver",
     "applications": "Başvurular",
+    "menu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
     "languageSelector": "Dil seçin",
     "toggleTheme": "Temayı değiştir",
     "errorGeneric": "Bir hata oluştu. Lütfen tekrar deneyin.",

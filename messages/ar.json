@@ -11,6 +11,8 @@
     "myVacancies": "وظائفي",
     "postJob": "نشر وظيفة",
     "applications": "الطلبات",
+    "menu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
     "languageSelector": "اختر اللغة",
     "toggleTheme": "تبديل المظهر",
     "errorGeneric": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",

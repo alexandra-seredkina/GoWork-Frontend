@@ -12,7 +12,7 @@ import {
 } from '@/i18n/routing';
 import { useAuth } from '@/src/hooks/useAuth';
 import { profilesApi } from '@/src/lib/profiles-api';
-import { Sun, Moon } from 'lucide-react';
+import { Menu, X, Sun, Moon } from 'lucide-react';
 import Image from 'next/image';
 
 const localeFlags: Record<AppLocale, string> = {
@@ -38,6 +38,7 @@ export function Header() {
   const router = useRouter();
   const { isAuthenticated, user, logout } = useAuth();
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const resolved = getInitialTheme();
@@ -47,6 +48,17 @@ export function Header() {
     });
     return () => window.cancelAnimationFrame(raf);
   }, []);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMobileMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [mobileMenuOpen]);
 
   const toggleTheme = useCallback(() => {
     setTheme((prev) => {
@@ -77,9 +89,18 @@ export function Header() {
     [locale, isAuthenticated, pathname, router],
   );
 
+  const handleLogout = useCallback(() => {
+    setMobileMenuOpen(false);
+    void logout();
+  }, [logout]);
+
   const isEmployer = user?.role === 'EMPLOYER';
+
   const navLinkClass =
     'text-sm font-medium text-zinc-600 transition-colors hover:text-black dark:text-zinc-400 dark:hover:text-zinc-50';
+  const mobileNavLinkClass =
+    'block rounded-md px-3 py-2 text-base font-medium text-zinc-700 hover:bg-zinc-100 hover:text-black dark:text-zinc-200 dark:hover:bg-zinc-800 dark:hover:text-zinc-50';
+
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/95 backdrop-blur dark:border-zinc-800 dark:bg-zinc-900/95">
       <div className="container mx-auto flex items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
@@ -91,10 +112,12 @@ export function Header() {
           <span>GoWork</span>
         </Link>
 
-        <nav aria-label="Main navigation" className="flex items-center gap-5">
+        {/* Desktop Navigation */}
+        <nav aria-label="Main navigation" className="hidden items-center gap-5 md:flex">
           <Link href="/vacancies" className={navLinkClass}>
             {t('vacancies')}
           </Link>
+
           {isAuthenticated ? (
             <>
               {isEmployer ? (
@@ -122,7 +145,7 @@ export function Header() {
               </Link>
               <button
                 type="button"
-                onClick={() => void logout()}
+                onClick={handleLogout}
                 className={`cursor-pointer ${navLinkClass}`}
               >
                 {t('logout')}
@@ -141,21 +164,25 @@ export function Header() {
               </Link>
             </>
           )}
+
           <div className="flex items-center gap-2 border-l border-zinc-200 pl-4 dark:border-zinc-800">
             <button
               type="button"
               onClick={toggleTheme}
-              className="cursor-pointer rounded-md p-2 text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-black dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
+              className="cursor-pointer rounded-md p-2 text-zinc-600 hover:bg-zinc-100 hover:text-black dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
               aria-label={t('toggleTheme')}
             >
-              {theme === 'light' ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
+              {theme === 'light' ? (
+                <Moon className="h-5 w-5" />
+              ) : (
+                <Sun className="h-5 w-5" />
+              )}
             </button>
-
             <select
               value={locale}
               onChange={(e) => changeLocale(e.target.value)}
               aria-label={t('languageSelector')}
-              className="rounded-md border border-zinc-300 bg-white px-2 py-1.5 text-sm text-zinc-700 focus:border-black focus:outline-none dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300 dark:focus:border-zinc-50"
+              className="rounded-md border border-zinc-300 bg-white px-2 py-1.5 text-sm text-zinc-700 focus:border-zinc-500 focus:outline-none dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300"
             >
               {routing.locales.map((loc) => (
                 <option key={loc} value={loc}>
@@ -165,7 +192,127 @@ export function Header() {
             </select>
           </div>
         </nav>
+
+        {/* Mobile Controls */}
+        <div className="flex items-center gap-1.5 md:hidden">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="rounded-md p-2 text-zinc-600 hover:bg-zinc-100 hover:text-black dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
+            aria-label={t('toggleTheme')}
+          >
+            {theme === 'light' ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
+          </button>
+          <select
+            value={locale}
+            onChange={(e) => changeLocale(e.target.value)}
+            aria-label={t('languageSelector')}
+            className="rounded-md border border-zinc-300 bg-white px-1.5 py-1 text-sm text-zinc-700 focus:border-zinc-500 focus:outline-none dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300"
+          >
+            {routing.locales.map((loc) => (
+              <option key={loc} value={loc}>
+                {localeFlags[loc]} {loc.toUpperCase()}
+              </option>
+            ))}
+          </select>
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+            className="rounded-md p-2 text-zinc-700 hover:bg-zinc-100 dark:text-zinc-200 dark:hover:bg-zinc-800"
+            aria-label={mobileMenuOpen ? t('closeMenu') : t('menu')}
+            aria-expanded={mobileMenuOpen}
+          >
+            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
       </div>
+
+      {/* Mobile Navigation Drawer */}
+      {mobileMenuOpen && (
+        <nav
+          aria-label="Mobile navigation"
+          className="border-t border-zinc-200 bg-white px-4 py-3 dark:border-zinc-800 dark:bg-zinc-900 md:hidden"
+        >
+          <div className="space-y-1">
+            <Link
+              href="/vacancies"
+              onClick={() => setMobileMenuOpen(false)}
+              className={mobileNavLinkClass}
+            >
+              {t('vacancies')}
+            </Link>
+
+            {isAuthenticated ? (
+              <>
+                {isEmployer ? (
+                  <>
+                    <Link
+                      href="/candidates"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={mobileNavLinkClass}
+                    >
+                      {t('candidates')}
+                    </Link>
+                    <Link
+                      href="/my-vacancies"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={mobileNavLinkClass}
+                    >
+                      {t('myVacancies')}
+                    </Link>
+                    <Link
+                      href="/vacancies/create"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={mobileNavLinkClass}
+                    >
+                      {t('postJob')}
+                    </Link>
+                  </>
+                ) : (
+                  <Link
+                    href="/applications"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={mobileNavLinkClass}
+                  >
+                    {t('applications')}
+                  </Link>
+                )}
+                <Link
+                  href="/profile"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={mobileNavLinkClass}
+                >
+                  {t('profile')}
+                </Link>
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className={`w-full text-left ${mobileNavLinkClass} text-red-600 dark:text-red-400`}
+                >
+                  {t('logout')}
+                </button>
+              </>
+            ) : (
+              <div className="flex flex-col gap-2 pt-2">
+                <Link
+                  href="/login"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block w-full rounded-md border border-zinc-300 px-4 py-2 text-center text-sm font-medium text-zinc-900 hover:bg-zinc-50 dark:border-zinc-700 dark:text-zinc-50 dark:hover:bg-zinc-800"
+                >
+                  {t('login')}
+                </Link>
+                <Link
+                  href="/register"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block w-full rounded-md bg-black px-4 py-2 text-center text-sm font-medium text-white hover:bg-zinc-800 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
+                >
+                  {t('register')}
+                </Link>
+              </div>
+            )}
+          </div>
+        </nav>
+      )}
     </header>
   );
 }
